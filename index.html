@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arunkumar — Personal Tech Exam Hub</title>
+  <title>Exam Hub — Arunkumar Tech &amp; Interview Prep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -34,9 +34,191 @@
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
+    .md-prose h1 { font-size: 1.75rem; font-weight: 800; margin: 0 0 0.75rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+    .md-prose h2 { font-size: 1.3rem; font-weight: 700; margin: 1.5rem 0 0.6rem; color: #1e1b4b; }
+    .md-prose h3 { font-size: 1.05rem; font-weight: 700; margin: 1.15rem 0 0.45rem; color: #312e81; }
+    .md-prose p { margin: 0 0 0.85rem; line-height: 1.7; color: #334155; }
+    .md-prose ul, .md-prose ol { margin: 0 0 0.9rem 1.4rem; color: #334155; line-height: 1.65; }
+    .md-prose ul { list-style-type: disc; }
+    .md-prose ol { list-style-type: decimal; }
+    .md-prose li { margin-bottom: 0.3rem; }
+    .md-prose code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; color: #312e81; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.88em; }
+    .md-prose pre { background: #0f172a; color: #f8fafc; padding: 0.9rem 1rem; border-radius: 0.65rem; overflow-x: auto; margin: 0 0 1rem; font-size: 0.84rem; line-height: 1.55; }
+    .md-prose pre code { background: transparent; color: inherit; padding: 0; }
+    .md-prose blockquote { border-left: 4px solid #6366f1; background: #eef2ff; padding: 0.65rem 1rem; margin: 0 0 1rem; color: #312e81; border-radius: 0 0.5rem 0.5rem 0; }
+    .md-prose table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 0.9rem; }
+    .md-prose th, .md-prose td { border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; text-align: left; }
+    .md-prose th { background: #f8fafc; font-weight: 700; color: #0f172a; }
+    .md-prose strong { color: #0f172a; font-weight: 700; }
+
+    .pdf-section {
+      margin-bottom: 0.5rem;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    @media print {
+      body, body * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      html body[class] {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #0f172a !important;
+      }
+      html.dark body[class] {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #0f172a !important;
+      }
+      html.dark body[class][class] {
+        background-color: #ffffff !important;
+        background-image: none !important;
+      }
+      html body[class~="bg-[#f4f6fc]"],
+      html.dark body[class~="dark:bg-slate-950"] {
+        background-color: #ffffff !important;
+      }
+      body [class*="dark:text-"] { color: #0f172a !important; }
+      body [class~="text-slate-400"],
+      body [class~="text-slate-500"],
+      body [class~="text-slate-600"],
+      body [class~="text-indigo-100"],
+      body [class*="dark:text-slate-400"],
+      body [class*="dark:text-slate-500"],
+      body [class*="dark:text-slate-600"],
+      body [class*="dark:text-indigo-100"] {
+        color: #1e293b !important;
+      }
+      #results-view h1, #results-view h2, #results-view h3, #results-view h4, #results-view h5, #results-view h6,
+      #pdf-paper h1, #pdf-paper h2, #pdf-paper h3, #pdf-paper h4, #pdf-paper h5, #pdf-paper h6 {
+        color: #000000 !important;
+      }
+      #left-sidebar, #global-header, #mobile-sidebar-backdrop, #toast, .no-print { display: none !important; }
+      body.printing-md-pdf #app-shell { display: none !important; }
+      body.printing-md-pdf #pdf-fullscreen-modal {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+      body.printing-md-pdf #pdf-preview-toolbar { display: none !important; }
+      body.printing-md-pdf #pdf-paper {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+        min-height: 0 !important;
+      }
+      .md-prose p, .md-prose li, .md-prose td, .md-prose blockquote {
+        color: #0f172a !important;
+        font-size: 10.5pt !important;
+        line-height: 1.6 !important;
+      }
+      .md-prose pre {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        color: #0f172a !important;
+        font-size: 9.5pt !important;
+      }
+      .md-prose pre code {
+        background: transparent !important;
+        color: #0f172a !important;
+      }
+      .md-prose h1, .md-prose h2, .md-prose h3 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .md-prose pre, .md-prose table, .md-prose blockquote, .md-prose ul, .md-prose ol {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      body.pdf-keep-sections .pdf-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      body:not(.printing-md-pdf) #results-view {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      body:not(.printing-md-pdf) .review-card-item {
+        border: 1px solid #cbd5e1 !important;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      body:not(.printing-md-pdf) .scorecard-header {
+        border: 1px solid #cbd5e1 !important;
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #0f172a !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      body:not(.printing-md-pdf) .scorecard-header * {
+        color: #0f172a !important;
+      }
+      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-400"],
+      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-500"],
+      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-600"],
+      body:not(.printing-md-pdf) .scorecard-header [class~="text-indigo-100"],
+      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-400"],
+      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-500"],
+      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-600"],
+      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-indigo-100"],
+      #pdf-paper > div:first-child {
+        color: #1e293b !important;
+      }
+      html.dark #results-view [class*="dark:bg-"],
+      html.dark #pdf-paper [class*="dark:bg-"] {
+        background-color: #ffffff !important;
+      }
+      html.dark #results-view, html.dark #results-view *,
+      html.dark #pdf-paper, html.dark #pdf-paper * {
+        color: #0f172a !important;
+      }
+      html.dark #results-view .scorecard-header,
+      html.dark #pdf-paper {
+        background-color: #ffffff !important;
+        background-image: none !important;
+      }
+      html.dark #results-view h1, html.dark #results-view h2, html.dark #results-view h3,
+      html.dark #results-view h4, html.dark #results-view h5, html.dark #results-view h6,
+      html.dark #pdf-paper h1, html.dark #pdf-paper h2, html.dark #pdf-paper h3,
+      html.dark #pdf-paper h4, html.dark #pdf-paper h5, html.dark #pdf-paper h6 {
+        color: #000000 !important;
+      }
+      html.dark #results-view [class~="text-slate-400"],
+      html.dark #results-view [class~="text-slate-500"],
+      html.dark #results-view [class~="text-slate-600"],
+      html.dark #results-view [class~="text-indigo-100"],
+      html.dark #pdf-paper [class~="text-slate-400"],
+      html.dark #pdf-paper [class~="text-slate-500"],
+      html.dark #pdf-paper [class~="text-slate-600"],
+      html.dark #pdf-paper [class~="text-indigo-100"],
+      html.dark #results-view [class*="dark:text-slate-400"],
+      html.dark #results-view [class*="dark:text-slate-500"],
+      html.dark #results-view [class*="dark:text-slate-600"],
+      html.dark #results-view [class*="dark:text-indigo-100"],
+      html.dark #pdf-paper [class*="dark:text-slate-400"],
+      html.dark #pdf-paper [class*="dark:text-slate-500"],
+      html.dark #pdf-paper [class*="dark:text-slate-600"],
+      html.dark #pdf-paper [class*="dark:text-indigo-100"] {
+        color: #1e293b !important;
+      }
+    }
   </style>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 </head>
-<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-200">
+<body class="min-h-screen bg-[#f4f6fc] text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-200">
   <!-- Hidden File Input for JSON Restore -->
   <input id="restore-file-input" type="file" accept=".json,application/json" class="hidden" />
 
@@ -49,7 +231,7 @@
   </div>
 
   <!-- Generic Confirmation Modal -->
-  <div id="confirm-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
     <div class="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xl fade-in">
       <h3 id="confirm-modal-title" class="text-lg font-bold text-slate-900 dark:text-white mb-2">Confirm Action</h3>
       <p id="confirm-modal-body" class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed"></p>
@@ -65,7 +247,7 @@
   </div>
 
   <!-- Attempt History Modal -->
-  <div id="history-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
+  <div id="history-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
     <div class="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xl fade-in max-h-[85vh] flex flex-col">
       <div class="flex items-center justify-between mb-4">
         <div>
@@ -83,7 +265,7 @@
   </div>
 
   <!-- Cloud Sync (Supabase Online DB) Modal -->
-  <div id="cloud-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
+  <div id="cloud-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
     <div class="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xl fade-in max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between mb-3">
         <div>
@@ -108,7 +290,7 @@
         </div>
         <div>
           <label for="sb-key-input" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Supabase Anon Public Key</label>
-          <input id="sb-key-input" type="text" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6..." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs sm:text-sm font-mono text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
+          <input id="sb-key-input" type="text" placeholder="sb_publishable_..." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs sm:text-sm font-mono text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
         </div>
       </div>
 
@@ -140,391 +322,840 @@
 alter table exam_hub_tests enable row level security;
 create policy "Public access exam_hub_tests"
   on exam_hub_tests for all using (true) with check (true);</pre>
-        <p class="mt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
-          Hosting tip: Paste your URL &amp; Anon Key into <code>DEFAULT_SUPABASE_CONFIG</code> at the top of the script before deploying to Netlify/GitHub Pages so every visitor gets instant cloud sync. Your personal attempt scores stay private per browser.
-        </p>
       </div>
     </div>
   </div>
 
-  <!-- TOP GLOBAL NAV (Shown on Home & Import views) -->
-  <header id="global-header" class="sticky top-0 z-20 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xs">
-    <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-      <button id="nav-home-btn" type="button" class="flex items-center gap-2.5 text-left">
-        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white font-extrabold text-sm shadow-xs">
-          EH
+  <!-- Full-Screen Markdown PDF Preview Modal -->
+  <div id="pdf-fullscreen-modal" class="fixed inset-0 z-50 hidden flex-col bg-slate-900/95 overflow-y-auto">
+    <div id="pdf-preview-toolbar" class="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 border-b border-slate-700 bg-slate-900/95 px-4 sm:px-8 py-3 text-white backdrop-blur-xs">
+      <div class="flex items-center gap-3">
+        <button id="pdf-back-edit-btn" type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-600 bg-slate-800 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-slate-700 transition">
+          ← Back to Edit
+        </button>
+        <span id="pdf-preview-title-badge" class="text-xs sm:text-sm font-bold text-indigo-300 truncate max-w-xs sm:max-w-md">Document Preview</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <label class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-200 cursor-pointer select-none">
+          <input id="pdf-keep-together-toggle" type="checkbox" checked class="h-3.5 w-3.5 rounded border-slate-500 text-indigo-500 focus:ring-indigo-500" />
+          <span>Keep Each Topic Together</span>
+        </label>
+        <button id="pdf-download-btn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2 text-xs sm:text-sm font-bold text-slate-950 hover:bg-emerald-400 transition">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Download PDF</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="flex-1 p-4 sm:p-8 flex justify-center">
+      <article id="pdf-paper" class="w-full max-w-[820px] min-h-[1000px] rounded-2xl bg-white text-slate-900 p-7 sm:p-12 shadow-2xl md-prose"></article>
+    </div>
+  </div>
+
+  <!-- Edit Profile Modal -->
+  <div id="edit-profile-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-xs">
+    <div class="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xl fade-in">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Edit Profile</h3>
+        <button id="close-edit-profile-btn" type="button" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="space-y-3.5 mb-5">
+        <div>
+          <label for="ep-name-input" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Full Name</label>
+          <input id="ep-name-input" type="text" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
         </div>
         <div>
-          <div class="text-sm sm:text-base font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">Exam Hub</div>
-          <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Personal Tech &amp; Interview Prep</div>
+          <label for="ep-role-input" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Headline / Role</label>
+          <input id="ep-role-input" type="text" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
         </div>
-      </button>
-
-      <div class="flex items-center gap-2">
-        <button id="theme-toggle-btn" type="button" title="Toggle Dark/Light Theme" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
-          <svg id="theme-icon-sun" class="h-4 w-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-          </svg>
-          <svg id="theme-icon-moon" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-          </svg>
-        </button>
-
-        <button id="cloud-sync-btn" type="button" title="Online DB Sync (Supabase)" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2.5 sm:px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
-          <span id="cloud-dot" class="h-2 w-2 rounded-full bg-slate-400"></span>
-          <span id="cloud-btn-label" class="hidden sm:inline">Cloud DB</span>
-        </button>
-
-        <button id="export-backup-btn" type="button" title="Export Backup JSON" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
-          Backup
-        </button>
-
-        <button id="import-backup-btn" type="button" title="Restore Backup JSON" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
-          Restore
-        </button>
-
-        <button id="open-add-test-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700 shadow-xs transition">
-          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-          </svg>
-          <span>Add Test</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- VIEW 1: HOME / TEST LIBRARY DASHBOARD -->
-  <main id="home-view" class="mx-auto max-w-5xl px-4 py-7 fade-in">
-    <!-- Hero Banner -->
-    <div class="rounded-3xl bg-gradient-to-r from-indigo-600 via-indigo-700 to-violet-700 p-6 sm:p-8 text-white shadow-sm mb-6">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wide mb-2">Static Web App · Paste &amp; Practice</span>
-          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Your Tech MCQ Test Library</h1>
-          <p class="mt-1.5 text-sm text-indigo-100 max-w-xl">
-            Paste any Markdown question set from chat to generate a new timed or practice test instantly. All your tests and attempt scores stay saved together.
-          </p>
+          <label for="ep-skills-input" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Top Skills (comma-separated)</label>
+          <input id="ep-skills-input" type="text" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
         </div>
-        <button id="hero-add-test-btn" type="button" class="shrink-0 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-indigo-700 shadow-sm hover:bg-indigo-50 transition">
-          + Paste New Test
-        </button>
+      </div>
+      <div class="flex items-center justify-end gap-2.5">
+        <button id="cancel-edit-profile-btn" type="button" class="rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800">Cancel</button>
+        <button id="save-edit-profile-btn" type="button" class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-bold text-white hover:bg-indigo-700">Save Profile</button>
       </div>
     </div>
+  </div>
 
-    <!-- Stats Row -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-7">
-      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-        <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Saved Tests</div>
-        <div id="stat-total-tests" class="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">0</div>
-      </div>
-      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-        <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Total Questions</div>
-        <div id="stat-total-questions" class="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">0</div>
-      </div>
-      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-        <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Completed Runs</div>
-        <div id="stat-total-attempts" class="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">0</div>
-      </div>
-      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-        <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Average Best Score</div>
-        <div id="stat-avg-score" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">—</div>
-      </div>
-    </div>
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="mobile-sidebar-backdrop" class="fixed inset-0 z-30 hidden bg-slate-950/60 backdrop-blur-xs md:hidden"></div>
 
-    <!-- Mobile Backup/Restore Buttons -->
-    <div class="flex sm:hidden items-center gap-2 mb-5">
-      <button id="mobile-export-btn" type="button" class="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
-        Export Backup
-      </button>
-      <button id="mobile-import-btn" type="button" class="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200">
-        Restore Backup
-      </button>
-    </div>
-
-    <!-- Recent Tests Grid (Shows top 2 only) -->
-    <div class="flex items-center justify-between gap-3 mb-4">
+  <!-- APP SHELL (Sidebar + Main Workspace) -->
+  <div id="app-shell" class="min-h-screen flex">
+    <!-- LEFT DARK NAVY SIDEBAR -->
+    <aside id="left-sidebar" class="fixed inset-y-0 left-0 z-40 w-60 -translate-x-full md:translate-x-0 md:sticky md:top-0 md:h-screen shrink-0 bg-gradient-to-b from-[#17153b] via-[#1b1846] to-[#12102c] text-white flex flex-col justify-between p-5 transition-transform duration-200 shadow-xl md:shadow-none">
       <div>
-        <h2 class="text-base font-bold text-slate-900 dark:text-white">Recent Tests</h2>
-        <span id="storage-mode-caption" class="text-xs text-slate-500 dark:text-slate-400">Showing latest 2 tests · Local Mode</span>
-      </div>
-      <button id="view-all-tests-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 px-3.5 py-2 text-xs sm:text-sm font-bold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 transition">
-        <span id="view-all-label">View All Tests</span>
-        <span>→</span>
-      </button>
-    </div>
-    <div id="tests-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-  </main>
-
-  <!-- VIEW 1B: ALL TESTS LIBRARY SECTION -->
-  <main id="all-tests-view" class="hidden mx-auto max-w-5xl px-4 py-7 fade-in">
-    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-      <div>
-        <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">All Saved Tests</h1>
-        <p id="all-tests-count-sub" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Browse, search, and filter your full question bank.</p>
-      </div>
-      <button id="back-from-all-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800">
-        ← Back to Home
-      </button>
-    </div>
-
-    <div class="flex flex-col sm:flex-row gap-3 mb-6">
-      <input id="all-tests-search" type="search" placeholder="Search tests by title or topic..." class="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
-      <select id="all-tests-category" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none">
-        <option value="all">All Categories</option>
-      </select>
-    </div>
-
-    <div id="all-tests-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-  </main>
-
-  <!-- VIEW 2: ADD / PASTE NEW TEST -->
-  <main id="add-test-view" class="hidden mx-auto max-w-4xl px-4 py-7 fade-in">
-    <div class="flex items-center justify-between mb-5">
-      <div>
-        <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">Paste Markdown to Create Test</h1>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Copy any structured Markdown quiz from chat and paste it below.</p>
-      </div>
-      <button id="back-from-add-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800">
-        Back to Library
-      </button>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-      <div class="lg:col-span-7 flex flex-col">
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-xs">
-          <div class="flex items-center justify-between mb-2.5">
-            <label for="md-input" class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Markdown or JSON Input</label>
-            <div class="flex items-center gap-2">
-              <button id="load-sample-btn" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Load Sample</button>
-              <span class="text-slate-300 dark:text-slate-700">|</span>
-              <button id="clear-md-btn" type="button" class="text-xs font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200">Clear</button>
+        <!-- Brand -->
+        <div class="flex items-center justify-between mb-7">
+          <button id="sidebar-brand-btn" type="button" class="flex items-center gap-3 text-left">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 shadow-md">
+              <svg class="h-5 w-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              </svg>
             </div>
-          </div>
-          <textarea id="md-input" rows="15" placeholder="# Sunday Test #1&#10;## Power BI (DAX) | Data Analytics & BI&#10;Q: Which DAX function overrides filter context?&#10;A) SUMX&#10;B) CALCULATE&#10;C) RELATED&#10;D) VALUES&#10;Answer: B&#10;Why: CALCULATE evaluates an expression in a modified filter context." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 p-3.5 font-mono text-xs sm:text-sm text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none leading-relaxed"></textarea>
-        </div>
-      </div>
-
-      <div class="lg:col-span-5 flex flex-col gap-4">
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs">
-          <h2 class="text-sm font-bold text-slate-900 dark:text-white mb-3">Live Parse Preview</h2>
-          <div id="parse-status-box" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 text-sm text-slate-600 dark:text-slate-300 mb-4">
-            Paste Markdown on the left to preview detected questions.
-          </div>
-
-          <div class="space-y-2.5">
-            <button id="save-and-launch-btn" type="button" disabled class="w-full rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed transition">
-              Save &amp; Start Exam
-            </button>
-            <button id="save-only-btn" type="button" disabled class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition">
-              Save to Library Only
-            </button>
-          </div>
-        </div>
-
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
-          <div class="font-bold text-slate-800 dark:text-slate-200">Supported Format Tips</div>
-          <p>• <code># Title</code> sets the test name</p>
-          <p>• <code>## Topic | Category</code> groups questions</p>
-          <p>• <code>Q:</code> starts a question, <code>A)</code>–<code>D)</code> options</p>
-          <p>• <code>Answer: B</code> and <code>Why: ...</code> set key &amp; explanation</p>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- VIEW 3: PRE-EXAM LAUNCH SCREEN -->
-  <main id="launch-view" class="hidden mx-auto max-w-2xl px-4 py-8 fade-in">
-    <div class="overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
-      <div class="bg-gradient-to-r from-indigo-600 to-violet-700 p-6 sm:p-8 text-white">
-        <button id="launch-back-btn" type="button" class="inline-flex items-center gap-1 text-xs font-semibold text-indigo-100 hover:text-white mb-3">
-          ← Back to Library
-        </button>
-        <h1 id="launch-title" class="text-2xl font-extrabold tracking-tight">Test Title</h1>
-        <p id="launch-subtitle" class="text-sm text-indigo-100 mt-1"></p>
-      </div>
-
-      <div class="p-6 sm:p-8 space-y-5">
-        <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">Choose Mode</label>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button id="mode-exam-btn" type="button" class="mode-choice rounded-2xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/40 p-4 text-left transition">
-              <div class="font-bold text-sm text-slate-900 dark:text-white">Exam Mode</div>
-              <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Timed test with scorecard and full review at the end.</div>
-            </button>
-            <button id="mode-practice-btn" type="button" class="mode-choice rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 text-left transition">
-              <div class="font-bold text-sm text-slate-900 dark:text-white">Practice Mode</div>
-              <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Instant right/wrong feedback &amp; explanation on every click.</div>
-            </button>
-          </div>
-        </div>
-
-        <div id="launch-timer-box" class="flex items-center justify-between gap-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4">
-          <label class="flex items-center gap-3 cursor-pointer select-none">
-            <input id="launch-timer-toggle" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
             <div>
-              <div class="text-sm font-semibold text-slate-800 dark:text-slate-200">Enable countdown timer</div>
-              <div id="launch-timer-hint" class="text-xs text-slate-500 dark:text-slate-400">20 minutes (1 min per question)</div>
+              <div class="text-base font-extrabold tracking-tight leading-tight">Exam Hub</div>
+              <div class="text-[11px] text-indigo-300 font-medium">Learn · Practice · Excel</div>
             </div>
-          </label>
-        </div>
-
-        <div id="launch-categories" class="flex flex-wrap gap-2"></div>
-
-        <button id="begin-test-btn" type="button" class="w-full rounded-2xl bg-indigo-600 px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-indigo-700 transition">
-          Start Now
-        </button>
-      </div>
-    </div>
-  </main>
-
-  <!-- VIEW 4: ACTIVE EXAM / PRACTICE SCREEN -->
-  <div id="exam-view" class="hidden min-h-screen flex-col">
-    <header class="sticky top-0 z-20 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xs">
-      <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-        <div class="min-w-0">
-          <div class="flex items-center gap-2">
-            <span id="exam-header-title" class="text-sm font-bold text-slate-900 dark:text-white truncate">Exam</span>
-            <span id="exam-mode-pill" class="rounded-full bg-indigo-100 dark:bg-indigo-900/60 px-2 py-0.5 text-[11px] font-bold text-indigo-700 dark:text-indigo-300 shrink-0">Exam</span>
-          </div>
-          <div id="exam-progress-text" class="text-xs text-slate-500 dark:text-slate-400">Answered 0 of 20</div>
-        </div>
-
-        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-          <div id="timer-badge" class="flex items-center gap-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-sm font-bold text-slate-800 dark:text-slate-100 tabular-nums">
-            <svg class="h-4 w-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </button>
+          <button id="close-mobile-sidebar-btn" type="button" class="md:hidden rounded-lg p-1.5 text-indigo-200 hover:bg-white/10">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
             </svg>
-            <span id="timer-display">20:00</span>
-            <button id="pause-timer-btn" type="button" class="ml-1 rounded-md px-1 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700">Pause</button>
-          </div>
-          <button id="exit-exam-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
-            Exit
-          </button>
-          <button id="submit-exam-btn" type="button" class="rounded-xl bg-indigo-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700">
-            Finish
           </button>
         </div>
+
+        <!-- Nav Links (Dashboard, My Results, PDF Generator, Profile, Settings) -->
+        <nav class="space-y-1.5">
+          <button data-nav="home-view" type="button" class="sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold transition bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm">
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+            <span>Dashboard</span>
+          </button>
+
+          <button data-nav="my-results-view" type="button" class="sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-indigo-200 hover:bg-white/10 hover:text-white transition">
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+            <span>My Results</span>
+          </button>
+
+          <button data-nav="pdf-gen-view" type="button" class="sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-indigo-200 hover:bg-white/10 hover:text-white transition">
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+            <span>PDF Generator</span>
+          </button>
+
+          <button data-nav="profile-view" type="button" class="sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-indigo-200 hover:bg-white/10 hover:text-white transition">
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+            <span>Profile</span>
+          </button>
+
+          <button data-nav="settings-view" type="button" class="sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-indigo-200 hover:bg-white/10 hover:text-white transition">
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Settings</span>
+          </button>
+        </nav>
       </div>
-      <div class="h-1 w-full bg-slate-100 dark:bg-slate-800">
-        <div id="exam-progress-bar" class="h-1 bg-indigo-600 transition-all duration-300" style="width: 0%"></div>
+
+      <!-- Bottom Motivation Card -->
+      <div class="rounded-2xl bg-gradient-to-br from-indigo-600/80 to-violet-700/80 border border-white/10 p-4 text-center shadow-inner">
+        <div class="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-400/20 text-amber-300">
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5 4h14v3a5 5 0 01-4 4.9V14h3v2H6v-2h3v-2.1A5 5 0 015 7V4zm2 2v1a3 3 0 006 0V6H7zm10 0h-2v1a3 3 0 002-1zM8 18h8v2H8v-2z" />
+          </svg>
+        </div>
+        <div class="text-sm font-bold text-white">Keep Going!</div>
+        <div id="sidebar-motivation-sub" class="text-[11px] text-indigo-200 mt-0.5">You're doing great!</div>
       </div>
-    </header>
+    </aside>
 
-    <div class="mx-auto grid w-full max-w-5xl flex-1 grid-cols-1 gap-6 px-4 py-6 lg:grid-cols-12">
-      <!-- Question Area -->
-      <section class="lg:col-span-8 flex flex-col">
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-7 shadow-xs flex-1 flex flex-col justify-between">
-          <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <div class="flex flex-wrap items-center gap-2">
-                <span id="q-num-badge" class="rounded-lg bg-indigo-600 px-2.5 py-1 text-xs font-bold text-white">Q1</span>
-                <span id="q-cat-badge" class="rounded-lg bg-indigo-50 dark:bg-indigo-950/60 px-2.5 py-1 text-xs font-semibold text-indigo-700 dark:text-indigo-300">Category</span>
-                <span id="q-topic-badge" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">Topic</span>
-              </div>
-              <button id="flag-q-btn" type="button" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-amber-50 dark:hover:bg-amber-950/40 transition">
-                <span id="flag-q-text">Flag</span>
-              </button>
-            </div>
-
-            <h2 id="q-text" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-5"></h2>
-
-            <div id="options-list" class="space-y-3"></div>
-
-            <!-- Practice Mode Instant Feedback Box -->
-            <div id="practice-feedback" class="hidden mt-5 rounded-xl border p-4 text-sm leading-relaxed"></div>
-          </div>
-
-          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-            <button id="clear-choice-btn" type="button" class="text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-800 dark:hover:text-slate-200">
-              Clear choice
+    <!-- RIGHT WORKSPACE -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- TOP GLOBAL BAR -->
+      <header id="global-header" class="sticky top-0 z-20 bg-[#f4f6fc]/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/70 dark:border-slate-800/80">
+        <div class="mx-auto flex w-full items-center justify-between gap-3 px-4 sm:px-6 py-3">
+          <div class="flex items-center gap-3 flex-1 min-w-0">
+            <button id="open-mobile-sidebar-btn" type="button" class="md:hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-2 text-slate-700 dark:text-slate-200">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
             </button>
-            <div class="flex items-center gap-2.5">
-              <button id="prev-q-btn" type="button" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed">
-                Previous
-              </button>
-              <button id="next-q-btn" type="button" class="rounded-xl bg-slate-900 dark:bg-indigo-600 px-5 py-2 text-sm font-semibold text-white hover:bg-slate-800 dark:hover:bg-indigo-500">
-                Next
+
+            <div class="relative w-full max-w-md">
+              <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+              </svg>
+              <input id="global-search-input" type="search" placeholder="Search tests, topics..." class="w-full rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-10 pr-4 py-2 text-xs sm:text-sm text-slate-800 dark:text-slate-100 shadow-2xs focus:border-indigo-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button id="theme-toggle-btn" type="button" title="Toggle Dark/Light Theme" class="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+              <svg id="theme-icon-sun" class="h-4 w-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+              <svg id="theme-icon-moon" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </button>
+
+            <button id="cloud-sync-btn" type="button" title="Online DB Sync (Supabase)" class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+              <span id="cloud-dot" class="h-2 w-2 rounded-full bg-slate-400"></span>
+              <span id="cloud-btn-label" class="hidden sm:inline">Cloud DB</span>
+            </button>
+
+            <button id="topbar-profile-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 pl-1.5 pr-3 py-1 text-xs font-bold text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition">
+              <span id="topbar-avatar-letter" class="flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-xs font-extrabold text-white">A</span>
+              <span id="topbar-profile-name" class="hidden sm:inline">Arun</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- VIEW 1: DASHBOARD (HOME) -->
+      <main id="home-view" class="w-full px-4 sm:px-6 py-6 fade-in">
+        <!-- Hero Banner -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md mb-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="flex items-center gap-5">
+              <div class="hidden sm:flex h-20 w-24 shrink-0 items-center justify-center rounded-2xl bg-white/15 border border-white/20 backdrop-blur-xs shadow-inner">
+                <svg class="h-12 w-12 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <rect x="4" y="3" width="14" height="18" rx="2.5" class="fill-white/15" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 8h6M8 12h6M8 16h4" />
+                  <circle cx="18" cy="17" r="4" class="fill-emerald-400 stroke-emerald-200" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 17l1 1 2-2" class="stroke-slate-900" stroke-width="2" />
+                </svg>
+              </div>
+              <div>
+                <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider mb-2">Static Web App · Paste &amp; Practice</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Your Tech MCQ Test Library</h1>
+                <p class="mt-1 text-xs sm:text-sm text-indigo-100 max-w-xl">
+                  Paste any Markdown question set from chat to generate a new timed or practice test instantly. All your tests and attempt scores stay saved together.
+                </p>
+              </div>
+            </div>
+            <button id="hero-add-test-btn" type="button" class="shrink-0 rounded-full bg-white px-5 py-3 text-sm font-bold text-indigo-700 shadow-sm hover:bg-indigo-50 transition">
+              + Paste New Test →
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Stat Cards with Mini Sparklines -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-7">
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Saved Tests</div>
+                <div id="stat-total-tests" class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">0</div>
+              </div>
+            </div>
+            <svg class="h-8 w-14 shrink-0 text-blue-500 hidden sm:block" viewBox="0 0 60 32" fill="none">
+              <path d="M2 26 C14 24, 22 14, 34 16 C44 18, 50 8, 58 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">
+                <span class="text-lg font-extrabold">?</span>
+              </div>
+              <div>
+                <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Total Questions</div>
+                <div id="stat-total-questions" class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">0</div>
+              </div>
+            </div>
+            <svg class="h-8 w-14 shrink-0 text-emerald-500 hidden sm:block" viewBox="0 0 60 32" fill="none">
+              <path d="M2 27 C14 22, 24 20, 34 12 C44 6, 50 10, 58 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M5 4h14v3a5 5 0 01-4 4.9V14h3v2H6v-2h3v-2.1A5 5 0 015 7V4zm3 14h8v2H8v-2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Completed Runs</div>
+                <div id="stat-total-attempts" class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">0</div>
+              </div>
+            </div>
+            <svg class="h-8 w-14 shrink-0 text-amber-500 hidden sm:block" viewBox="0 0 60 32" fill="none">
+              <path d="M2 25 C16 25, 24 15, 36 17 C46 19, 52 9, 58 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-violet-100 dark:bg-violet-950/60 text-violet-600 dark:text-violet-400">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Average Best Score</div>
+                <div id="stat-avg-score" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 leading-tight">—</div>
+              </div>
+            </div>
+            <svg class="h-8 w-14 shrink-0 text-violet-500 hidden sm:block" viewBox="0 0 60 32" fill="none">
+              <path d="M2 26 C12 20, 22 22, 34 14 C44 7, 52 9, 58 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Recent Tests Header -->
+        <div class="flex items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="h-6 w-1 rounded-full bg-indigo-600"></span>
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-tight">Recent Tests</h2>
+              <span id="storage-mode-caption" class="text-xs text-slate-500 dark:text-slate-400">Showing latest 2 tests · Local Mode</span>
+            </div>
+          </div>
+          <button id="view-all-tests-btn" type="button" class="inline-flex items-center gap-1.5 rounded-full border border-indigo-200 dark:border-indigo-800 bg-white dark:bg-slate-900 px-4 py-2 text-xs sm:text-sm font-bold text-indigo-700 dark:text-indigo-300 shadow-2xs hover:bg-indigo-50 dark:hover:bg-indigo-950/60 transition">
+            <span id="view-all-label">View All Tests</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Recent 2 Test Cards -->
+        <div id="tests-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6"></div>
+
+        <!-- Bottom Progress Strip -->
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 px-5 py-4 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <span id="bottom-progress-text" class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">Track your progress and improve your score!</span>
+          </div>
+          <div class="flex items-center gap-3 sm:w-64">
+            <div class="h-2.5 flex-1 rounded-full bg-indigo-100 dark:bg-slate-800 overflow-hidden">
+              <div id="bottom-progress-bar" class="h-full rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <span id="bottom-progress-pct" class="text-xs font-bold text-indigo-700 dark:text-indigo-400 tabular-nums">0%</span>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 1B: ALL TESTS LIBRARY SECTION -->
+      <main id="all-tests-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in">
+
+        <div class="rounded-3xl bg-gradient-to-r from-[#1e1b4b] via-indigo-950 to-indigo-900 p-6 sm:p-7 text-white shadow-sm mb-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide mb-2">Full Question Bank</span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">All Saved Tests</h1>
+              <p id="all-tests-count-sub" class="text-xs sm:text-sm text-indigo-200 mt-1">Browse, search, and filter your full question bank.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <div class="rounded-2xl bg-white/10 border border-white/15 px-4 py-2.5 text-center">
+                <div id="all-stat-tests" class="text-lg font-extrabold leading-tight">0</div>
+                <div class="text-[11px] text-indigo-200">Tests</div>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/15 px-4 py-2.5 text-center">
+                <div id="all-stat-qs" class="text-lg font-extrabold leading-tight">0</div>
+                <div class="text-[11px] text-indigo-200">MCQs</div>
+              </div>
+              <div class="rounded-2xl bg-white/10 border border-white/15 px-4 py-2.5 text-center">
+                <div id="all-stat-runs" class="text-lg font-extrabold leading-tight">0</div>
+                <div class="text-[11px] text-indigo-200">Runs</div>
+              </div>
+              <button id="all-view-add-btn" type="button" class="rounded-full bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-indigo-700 shadow-xs hover:bg-indigo-50 transition">
+                + Add Test
               </button>
             </div>
           </div>
         </div>
-      </section>
 
-      <!-- Palette -->
-      <aside class="lg:col-span-4">
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs">
-          <div class="flex items-center justify-between mb-3">
-            <h3 class="text-sm font-bold text-slate-900 dark:text-white">Question Palette</h3>
-            <span id="palette-flagged-text" class="text-xs font-medium text-amber-600 dark:text-amber-400">0 flagged</span>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-2xs mb-6 space-y-3.5">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+              </svg>
+              <input id="all-tests-search" type="search" placeholder="Search tests by title, topic, or category..." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 pl-10 pr-4 py-2.5 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:bg-white dark:focus:bg-slate-900 focus:outline-none transition" />
+            </div>
+            <div class="flex items-center gap-2">
+              <select id="all-tests-category" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none">
+                <option value="all">All Categories</option>
+              </select>
+              <select id="all-tests-sort" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none">
+                <option value="newest">Sort: Newest</option>
+                <option value="best">Sort: Highest Score</option>
+                <option value="questions">Sort: Most Questions</option>
+                <option value="title">Sort: Title (A–Z)</option>
+              </select>
+            </div>
           </div>
-          <div id="palette-grid" class="grid grid-cols-5 gap-2 mb-4"></div>
-          <div class="grid grid-cols-2 gap-2 border-t border-slate-100 dark:border-slate-800 pt-3 text-xs text-slate-600 dark:text-slate-400">
-            <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded bg-indigo-600 inline-block"></span> Answered</div>
-            <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 inline-block"></span> Unanswered</div>
-            <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded bg-amber-400 inline-block"></span> Flagged</div>
-            <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded ring-2 ring-slate-900 dark:ring-white bg-slate-100 dark:bg-slate-800 inline-block"></span> Current</div>
+          <div id="all-category-pills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="all-tests-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </main>
+
+      <!-- VIEW 1C: MY RESULTS VIEW -->
+      <main id="my-results-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in">
+
+        <div class="rounded-3xl bg-gradient-to-r from-[#1e1b4b] via-indigo-950 to-indigo-900 p-6 sm:p-7 text-white shadow-sm mb-6">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">My Results &amp; Attempts</h1>
+          <p class="text-xs sm:text-sm text-indigo-200 mt-1">All your completed exam and practice runs in one place. Click any run to view its full scorecard and answer review.</p>
+        </div>
+
+        <div id="my-results-list" class="space-y-3"></div>
+      </main>
+
+      <!-- VIEW 1D: PROFILE VIEW (Full-Width) -->
+      <main id="profile-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in space-y-6">
+        <div class="rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div id="profile-avatar-letter" class="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-white/20 border border-white/25 text-3xl font-extrabold text-white shadow-inner">A</div>
+            <div>
+              <h1 id="profile-display-name" class="text-2xl sm:text-3xl font-extrabold tracking-tight">Arunkumar</h1>
+              <p id="profile-display-role" class="text-xs sm:text-sm text-indigo-100 mt-1">IT Student · Data Analytics &amp; Software Interview Prep</p>
+              <div id="profile-skills-chips" class="flex flex-wrap gap-2 mt-3"></div>
+            </div>
+          </div>
+          <button id="open-edit-profile-btn" type="button" class="shrink-0 self-start md:self-center inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-indigo-700 shadow-sm hover:bg-indigo-50 transition">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536M9 13l6.586-6.586a2 2 0 112.828 2.828L11.828 15.828a4 4 0 01-1.414.93l-3.121.936.936-3.121a4 4 0 01.93-1.414z" />
+            </svg>
+            <span>Edit Profile</span>
+          </button>
+        </div>
+
+        <div id="profile-summary-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs">
+            <div class="flex items-center justify-between mb-5">
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Topic Mastery Progress</h2>
+              <span class="text-xs text-slate-400">Live from your runs</span>
+            </div>
+            <div id="profile-mastery-bars" class="space-y-4"></div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs">
+              <h2 class="text-base font-bold text-slate-900 dark:text-white mb-4">Achievement Badges</h2>
+              <div id="profile-badges-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs flex-1">
+              <h2 class="text-base font-bold text-slate-900 dark:text-white mb-4">Recent Activity</h2>
+              <div id="profile-recent-activity" class="space-y-3"></div>
+            </div>
           </div>
         </div>
-      </aside>
+      </main>
+
+      <!-- VIEW 1E: SETTINGS VIEW (Full-Width) -->
+      <main id="settings-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in space-y-6">
+        <div class="scorecard-header rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Settings &amp; Sync</h1>
+          <p class="text-xs sm:text-sm text-indigo-100 mt-1">Manage your cloud database, backups, and exam preferences</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Online Database (Supabase)</h2>
+                <span id="settings-cloud-pill" class="rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 px-2.5 py-0.5 text-xs font-bold">Connected</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Manage your Supabase sync URL, Anon Key, and SQL setup.</p>
+            </div>
+            <div class="flex justify-end">
+              <button id="settings-open-cloud-btn" type="button" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-indigo-700 transition">
+                Configure Cloud DB
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs flex flex-col justify-between gap-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white mb-2">Backup &amp; Restore</h2>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Download all your tests and attempt history as JSON, or restore a saved file.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <button id="export-backup-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                Export Backup
+              </button>
+              <button id="import-backup-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                Restore Backup
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs space-y-4">
+            <h2 class="text-base font-bold text-slate-900 dark:text-white">Appearance &amp; Exam Defaults</h2>
+            <label class="flex items-center justify-between gap-3 cursor-pointer">
+              <span class="text-sm text-slate-700 dark:text-slate-300 font-medium">Dark Mode</span>
+              <input id="pref-dark-mode" type="checkbox" class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+            </label>
+            <label class="flex items-center justify-between gap-3 cursor-pointer">
+              <span class="text-sm text-slate-700 dark:text-slate-300 font-medium">Default 1-Min/Question Timer</span>
+              <input id="pref-default-timer" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+            </label>
+            <label class="flex items-center justify-between gap-3 cursor-pointer">
+              <span class="text-sm text-slate-700 dark:text-slate-300 font-medium">Keep PDF Topics Together</span>
+              <input id="pref-pdf-keep" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+            </label>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs flex flex-col justify-between gap-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white mb-2">Local Storage &amp; Reset</h2>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Clear your saved attempt history from this browser without deleting your Cloud DB tests.</p>
+            </div>
+            <button id="clear-attempts-btn" type="button" class="w-full rounded-xl border border-rose-200 dark:border-rose-900 bg-rose-50 dark:bg-rose-950/30 px-4 py-2.5 text-xs sm:text-sm font-semibold text-rose-700 dark:text-rose-300 hover:bg-rose-100 dark:hover:bg-rose-900/50 transition">
+              Clear Attempt History
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 1F: PDF GENERATOR (LOCAL ONLY) -->
+      <main id="pdf-gen-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in">
+        <div class="rounded-3xl bg-gradient-to-r from-[#1e1b4b] via-indigo-950 to-indigo-900 p-6 sm:p-7 text-white shadow-sm mb-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-wide mb-2">Local Tool · Not Stored in Cloud</span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Markdown to PDF Generator</h1>
+              <p class="text-xs sm:text-sm text-indigo-200 mt-1">Paste your study notes, Q&amp;As, or interview cheat sheets, preview full screen, and download as a clean PDF.</p>
+            </div>
+            <button id="pdf-preview-btn" type="button" class="shrink-0 rounded-full bg-emerald-400 px-5 py-3 text-sm font-bold text-slate-950 shadow-sm hover:bg-emerald-300 transition">
+              Preview Full Screen →
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex-1">
+              <label for="pdf-doc-title" class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Document Header / Filename</label>
+              <input id="pdf-doc-title" type="text" value="Study Notes — Tech Prep" placeholder="e.g. Day 1 Power BI & SQL Notes" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3.5 py-2 text-sm font-semibold text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
+            </div>
+            <div class="flex items-center gap-2 sm:pt-5">
+              <button id="pdf-load-sample-btn" type="button" class="rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 px-3.5 py-2 text-xs font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 transition">
+                Load Sample Notes
+              </button>
+              <button id="pdf-clear-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label for="pdf-md-input" class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Paste Markdown Text</label>
+            <textarea id="pdf-md-input" rows="15" placeholder="# My Study Notes&#10;&#10;## 1. Power BI DAX&#10;- **CALCULATE():** Modifies filter context...&#10;&#10;```sql&#10;SELECT * FROM Orders;&#10;```" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 p-4 font-mono text-xs sm:text-sm text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none leading-relaxed"></textarea>
+          </div>
+
+          <div class="flex justify-end">
+            <button id="pdf-preview-btn-2" type="button" class="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-indigo-700 transition">
+              Preview Full Screen &amp; Download PDF
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 2: ADD / PASTE NEW TEST -->
+      <main id="add-test-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">Paste Markdown to Create Test</h1>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Copy any structured Markdown quiz from chat and paste it below.</p>
+          </div>
+          <button id="back-from-add-btn" type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-xs hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Back to Library</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 flex flex-col">
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-xs">
+              <div class="flex items-center justify-between mb-2.5">
+                <label for="md-input" class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Markdown or JSON Input</label>
+                <div class="flex items-center gap-2">
+                  <button id="load-sample-btn" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Load Sample</button>
+                  <span class="text-slate-300 dark:text-slate-700">|</span>
+                  <button id="clear-md-btn" type="button" class="text-xs font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200">Clear</button>
+                </div>
+              </div>
+              <textarea id="md-input" rows="15" placeholder="# Sunday Test #1&#10;## Power BI (DAX) | Data Analytics & BI&#10;Q: Which DAX function overrides filter context?&#10;A) SUMX&#10;B) CALCULATE&#10;C) RELATED&#10;D) VALUES&#10;Answer: B&#10;Why: CALCULATE evaluates an expression in a modified filter context." class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 p-3.5 font-mono text-xs sm:text-sm text-slate-800 dark:text-slate-200 focus:border-indigo-500 focus:outline-none leading-relaxed"></textarea>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs">
+              <h2 class="text-sm font-bold text-slate-900 dark:text-white mb-3">Live Parse Preview</h2>
+              <div id="parse-status-box" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 text-sm text-slate-600 dark:text-slate-300 mb-4">
+                Paste Markdown on the left to preview detected questions.
+              </div>
+
+              <div class="space-y-2.5">
+                <button id="save-and-launch-btn" type="button" disabled class="w-full rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed transition">
+                  Save &amp; Start Exam
+                </button>
+                <button id="save-only-btn" type="button" disabled class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed transition">
+                  Save to Library Only
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
+              <div class="font-bold text-slate-800 dark:text-slate-200">Supported Format Tips</div>
+              <p>• <code># Title</code> sets the test name</p>
+              <p>• <code>## Topic | Category</code> groups questions</p>
+              <p>• <code>Q:</code> starts a question, <code>A)</code>–<code>D)</code> options</p>
+              <p>• <code>Answer: B</code> and <code>Why: ...</code> set key &amp; explanation</p>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 3: PRE-EXAM LAUNCH SCREEN -->
+      <main id="launch-view" class="hidden mx-auto w-full max-w-2xl px-4 sm:px-6 py-7 fade-in">
+        <div class="mb-4">
+          <button id="launch-back-btn" type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-xs hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Back to Library</span>
+          </button>
+        </div>
+
+        <div class="overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+          <div class="bg-gradient-to-r from-[#4f46e5] to-[#6d3ae8] p-6 sm:p-8 text-white">
+            <h1 id="launch-title" class="text-2xl font-extrabold tracking-tight">Test Title</h1>
+            <p id="launch-subtitle" class="text-sm text-indigo-100 mt-1"></p>
+          </div>
+
+          <div class="p-6 sm:p-8 space-y-5">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">Choose Mode</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button id="mode-exam-btn" type="button" class="mode-choice rounded-2xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/40 p-4 text-left transition">
+                  <div class="font-bold text-sm text-slate-900 dark:text-white">Exam Mode</div>
+                  <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Timed test with scorecard and full review at the end.</div>
+                </button>
+                <button id="mode-practice-btn" type="button" class="mode-choice rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 text-left transition">
+                  <div class="font-bold text-sm text-slate-900 dark:text-white">Practice Mode</div>
+                  <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Instant right/wrong feedback &amp; explanation on every click.</div>
+                </button>
+              </div>
+            </div>
+
+            <div id="launch-timer-box" class="flex items-center justify-between gap-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4">
+              <label class="flex items-center gap-3 cursor-pointer select-none">
+                <input id="launch-timer-toggle" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+                <div>
+                  <div class="text-sm font-semibold text-slate-800 dark:text-slate-200">Enable countdown timer</div>
+                  <div id="launch-timer-hint" class="text-xs text-slate-500 dark:text-slate-400">20 minutes (1 min per question)</div>
+                </div>
+              </label>
+            </div>
+
+            <div id="launch-categories" class="flex flex-wrap gap-2"></div>
+
+            <button id="begin-test-btn" type="button" class="w-full rounded-2xl bg-indigo-600 px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-indigo-700 transition">
+              Start Now
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- VIEW 4: ACTIVE EXAM / PRACTICE SCREEN (Full-Width) -->
+      <div id="exam-view" class="hidden min-h-screen flex-col w-full">
+        <header class="sticky top-0 z-20 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xs">
+          <div class="flex w-full items-center justify-between gap-3 px-4 sm:px-6 py-3">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span id="exam-header-title" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white truncate">Exam</span>
+                <span id="exam-mode-pill" class="rounded-full bg-indigo-100 dark:bg-indigo-900/60 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700 dark:text-indigo-300 uppercase shrink-0">Exam Mode</span>
+              </div>
+              <div id="exam-progress-text" class="text-xs text-slate-500 dark:text-slate-400">Answered 0 of 20</div>
+            </div>
+
+            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+              <div id="timer-badge" class="flex items-center gap-1.5 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-1.5 text-sm font-bold text-slate-800 dark:text-slate-100 tabular-nums">
+                <svg class="h-4 w-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span id="timer-display">20:00</span>
+                <span class="text-slate-300 dark:text-slate-600">|</span>
+                <button id="pause-timer-btn" type="button" class="text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Pause</button>
+              </div>
+              <button id="exit-exam-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700">
+                Exit
+              </button>
+              <button id="submit-exam-btn" type="button" class="rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-4 py-2 text-xs sm:text-sm font-bold text-white shadow-xs hover:opacity-95 transition">
+                Finish Exam
+              </button>
+            </div>
+          </div>
+          <div class="h-1 w-full bg-slate-100 dark:bg-slate-800">
+            <div id="exam-progress-bar" class="h-1 bg-gradient-to-r from-indigo-600 to-violet-600 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </header>
+
+        <div class="grid w-full flex-1 grid-cols-1 gap-6 px-4 sm:px-6 py-6 lg:grid-cols-12">
+          <section class="lg:col-span-8 flex flex-col">
+            <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xs flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="q-num-badge" class="rounded-full bg-indigo-600 px-3 py-1 text-xs font-bold text-white">Q1 / 20</span>
+                    <span id="q-cat-badge" class="rounded-full bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1 text-xs font-semibold text-indigo-700 dark:text-indigo-300">Category</span>
+                    <span id="q-topic-badge" class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-xs font-medium text-slate-600 dark:text-slate-300">Topic</span>
+                  </div>
+                  <button id="flag-q-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-amber-50 dark:hover:bg-amber-950/40 transition">
+                    <span id="flag-q-text">Flag</span>
+                  </button>
+                </div>
+
+                <h2 id="q-text" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed mb-6"></h2>
+
+                <div id="options-list" class="space-y-3.5"></div>
+
+                <div id="practice-feedback" class="hidden mt-5 rounded-xl border p-4 text-sm leading-relaxed"></div>
+              </div>
+
+              <div class="mt-8 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <button id="clear-choice-btn" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700">
+                  Clear choice
+                </button>
+                <div class="flex items-center gap-2.5">
+                  <button id="prev-q-btn" type="button" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed">
+                    Previous
+                  </button>
+                  <button id="next-q-btn" type="button" class="rounded-xl bg-slate-900 dark:bg-indigo-600 px-5 py-2 text-sm font-semibold text-white hover:bg-slate-800 dark:hover:bg-indigo-500">
+                    Next →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <aside class="lg:col-span-4">
+            <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-2xs flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">Question Palette</h3>
+                  <span id="palette-summary-text" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400">0 Answered · 0 Flagged</span>
+                </div>
+                <div id="palette-grid" class="grid grid-cols-5 gap-2.5 mb-5"></div>
+                <div class="grid grid-cols-2 gap-2.5 border-t border-slate-100 dark:border-slate-800 pt-4 text-xs text-slate-600 dark:text-slate-400">
+                  <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded bg-indigo-600 inline-block"></span> Answered</div>
+                  <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 inline-block"></span> Unanswered</div>
+                  <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded bg-amber-400 inline-block"></span> Flagged</div>
+                  <div class="flex items-center gap-1.5"><span class="h-3 w-3 rounded ring-2 ring-slate-900 dark:ring-white bg-slate-100 dark:bg-slate-800 inline-block"></span> Current</div>
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-400">
+                Keyboard: A–D to answer, Arrow keys to navigate
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- VIEW 5: RESULTS SCREEN (Full-Width) -->
+      <main id="results-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in space-y-6">
+        <div class="no-print">
+          <button id="result-top-back-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 shadow-2xs hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Back to Library</span>
+          </button>
+        </div>
+
+        <div class="rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5 mb-2">
+                <h1 id="result-test-title" class="text-2xl sm:text-3xl font-extrabold tracking-tight">Scorecard</h1>
+                <span id="result-mode-badge" class="rounded-full bg-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider">EXAM MODE</span>
+              </div>
+              <p id="result-subtitle" class="text-xs sm:text-sm text-indigo-100"></p>
+
+              <div class="mt-5 flex flex-wrap items-center gap-2.5 no-print">
+                <button id="copy-result-btn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-indigo-700 shadow-xs hover:bg-indigo-50 transition">
+                  Copy Result Summary
+                </button>
+                <button id="retake-test-btn" type="button" class="rounded-xl bg-white/15 border border-white/20 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-white/25 transition">
+                  Retake Test
+                </button>
+                <button id="export-review-pdf-top-btn" type="button" class="rounded-xl bg-white/15 border border-white/20 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white hover:bg-white/25 transition">
+                  Export as PDF
+                </button>
+              </div>
+            </div>
+
+            <div class="relative flex h-28 w-28 shrink-0 items-center justify-center self-start sm:self-center">
+              <svg class="h-28 w-28 -rotate-90" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="42" stroke="rgba(255,255,255,0.2)" stroke-width="8" fill="none" />
+                <circle id="result-ring-circle" cx="50" cy="50" r="42" stroke="#ffffff" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="264" stroke-dashoffset="264" class="transition-all duration-700" />
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                <span id="result-score-pct" class="text-2xl font-extrabold leading-none">0%</span>
+                <span id="result-score-frac" class="text-[10px] font-semibold text-indigo-100 mt-1">0/0 Correct</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs">
+            <h2 class="text-base font-bold text-slate-900 dark:text-white mb-4">Category Breakdown</h2>
+            <div id="result-category-bars" class="space-y-4"></div>
+          </div>
+
+          <div class="lg:col-span-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-2xs flex flex-col justify-between gap-4 no-print">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h3 class="text-base font-bold text-slate-900 dark:text-white">Score Summary &amp; Shareable Text</h3>
+                <button id="copy-result-btn-2" type="button" class="rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-slate-50 dark:hover:bg-slate-800">Copy Text</button>
+              </div>
+              <div id="result-mini-pills" class="flex flex-wrap gap-2 mb-3"></div>
+              <pre id="result-summary-pre" class="whitespace-pre-wrap rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3.5 text-xs text-slate-700 dark:text-slate-300 font-mono leading-relaxed max-h-48 overflow-y-auto"></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100 dark:border-slate-800">
+            <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Answer Review</h2>
+            <div class="flex flex-wrap items-center gap-2 no-print">
+              <div class="flex flex-wrap gap-1.5" id="review-filter-group">
+                <button data-filter="all" type="button" class="review-filter-btn rounded-lg bg-slate-900 dark:bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">All</button>
+                <button data-filter="incorrect" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Incorrect</button>
+                <button data-filter="skipped" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Skipped</button>
+                <button data-filter="correct" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Correct</button>
+              </div>
+              <button id="export-review-pdf-btn" type="button" class="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-indigo-700 transition">
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>Export as PDF</span>
+              </button>
+            </div>
+          </div>
+          <div id="result-review-list" class="space-y-4"></div>
+        </div>
+      </main>
     </div>
   </div>
-
-  <!-- VIEW 5: RESULTS SCREEN -->
-  <main id="results-view" class="hidden mx-auto max-w-4xl px-4 py-8 fade-in">
-    <div class="overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm mb-6">
-      <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-indigo-900 p-6 sm:p-8 text-white">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <span id="result-mode-badge" class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wide mb-2">Completed</span>
-            <h1 id="result-test-title" class="text-2xl sm:text-3xl font-extrabold">Scorecard</h1>
-            <p id="result-subtitle" class="text-sm text-indigo-200 mt-1"></p>
-          </div>
-          <div class="rounded-2xl bg-white/10 border border-white/15 px-6 py-4 text-center shrink-0">
-            <div id="result-score-pct" class="text-3xl sm:text-4xl font-extrabold">0%</div>
-            <div id="result-score-frac" class="text-xs font-medium text-indigo-200 mt-0.5">0 / 0 Correct</div>
-          </div>
-        </div>
-
-        <div class="mt-6 flex flex-wrap items-center gap-3">
-          <button id="copy-result-btn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-bold text-slate-950 hover:bg-emerald-400 transition">
-            Copy Result Summary for Chat
-          </button>
-          <button id="retake-test-btn" type="button" class="rounded-xl bg-white/15 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/25 transition">
-            Retake Test
-          </button>
-          <button id="result-home-btn" type="button" class="rounded-xl bg-white/10 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/20 transition">
-            Back to Library
-          </button>
-        </div>
-      </div>
-
-      <div class="p-6 sm:p-8">
-        <h2 class="text-base font-bold text-slate-900 dark:text-white mb-4">Category Breakdown</h2>
-        <div id="result-category-bars" class="space-y-4"></div>
-      </div>
-    </div>
-
-    <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 mb-6 shadow-xs">
-      <div class="flex items-center justify-between mb-2">
-        <h3 class="text-sm font-bold text-slate-900 dark:text-white">Shareable Summary (Paste in Chat)</h3>
-        <button id="copy-result-btn-2" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Copy text</button>
-      </div>
-      <pre id="result-summary-pre" class="whitespace-pre-wrap rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3.5 text-xs text-slate-700 dark:text-slate-300 font-mono leading-relaxed"></pre>
-    </div>
-
-    <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-xs">
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-        <h2 class="text-base font-bold text-slate-900 dark:text-white">Answer Review</h2>
-        <div class="flex flex-wrap gap-1.5" id="review-filter-group">
-          <button data-filter="all" type="button" class="review-filter-btn rounded-lg bg-slate-900 dark:bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">All</button>
-          <button data-filter="incorrect" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Incorrect</button>
-          <button data-filter="skipped" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Skipped</button>
-          <button data-filter="correct" type="button" class="review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">Correct</button>
-        </div>
-      </div>
-      <div id="result-review-list" class="space-y-4"></div>
-    </div>
-  </main>
 
   <script>
     const STORAGE_KEY = "arunkumar_exam_hub_v1";
@@ -532,8 +1163,6 @@ create policy "Public access exam_hub_tests"
     const CLOUD_CFG_KEY = "arunkumar_exam_hub_supabase_cfg";
     const THEME_KEY = "arunkumar_exam_hub_theme";
 
-    // Optional: Paste your free Supabase URL & Anon Public Key here before deploying to Netlify/GitHub Pages
-    // so every device and visitor gets instant online DB sync automatically.
     const DEFAULT_SUPABASE_CONFIG = {
       url: "https://foccjlxrspwsbuzmsoxs.supabase.co",
       anonKey: "sb_publishable_l03HnyWDd2eKaCPnnNTbSA_4OoD_tVU"
@@ -796,10 +1425,9 @@ D) Rename the collection
 Answer: B
 Why: Creating an index on email avoids slow full collection scans.`;
 
-    // App State
     let library = [];
     let activeTest = null;
-    let selectedMode = "exam"; // "exam" | "practice"
+    let selectedMode = "exam";
     let currentIndex = 0;
     let answers = {};
     let flagged = {};
@@ -810,10 +1438,11 @@ Why: Creating an index on email avoids slow full collection scans.`;
     let timerPaused = false;
     let examFinished = false;
     let reviewFilter = "all";
+    let viewingAnswers = {};
+    let lastLibraryView = "home-view";
     let parsedDraft = null;
     let pendingConfirmAction = null;
 
-    // Helpers
     function escapeHtml(str) {
       return String(str)
         .replace(/&/g, "&amp;")
@@ -884,22 +1513,50 @@ Why: Creating an index on email avoids slow full collection scans.`;
       }
     }
 
+    function closeMobileSidebar() {
+      document.getElementById("left-sidebar").classList.add("-translate-x-full");
+      document.getElementById("mobile-sidebar-backdrop").classList.add("hidden");
+    }
+
+    function updateSidebarActive(viewId) {
+      const activeTarget = (viewId === "launch-view" || viewId === "results-view" || viewId === "add-test-view")
+        ? lastLibraryView
+        : viewId;
+
+      document.querySelectorAll(".sidebar-nav-btn").forEach((btn) => {
+        const isActive = btn.dataset.nav === activeTarget;
+        if (isActive) {
+          btn.className = "sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-semibold transition bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm";
+        } else {
+          btn.className = "sidebar-nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-indigo-200 hover:bg-white/10 hover:text-white transition";
+        }
+      });
+    }
+
     function showView(viewId) {
-      ["home-view", "all-tests-view", "add-test-view", "launch-view", "exam-view", "results-view"].forEach((id) => {
+      const allViews = [
+        "home-view", "all-tests-view", "my-results-view",
+        "profile-view", "settings-view", "pdf-gen-view",
+        "add-test-view", "launch-view", "exam-view", "results-view"
+      ];
+      allViews.forEach((id) => {
         const el = document.getElementById(id);
         el.classList.add("hidden");
         if (id === "exam-view") el.classList.remove("flex");
       });
+
       const target = document.getElementById(viewId);
       target.classList.remove("hidden");
       if (viewId === "exam-view") target.classList.add("flex");
 
-      const showGlobalNav = viewId !== "exam-view";
-      document.getElementById("global-header").classList.toggle("hidden", !showGlobalNav);
+      const inExam = viewId === "exam-view";
+      document.getElementById("global-header").classList.toggle("hidden", inExam);
+      document.getElementById("left-sidebar").classList.toggle("hidden", inExam);
+      closeMobileSidebar();
+      updateSidebarActive(viewId);
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    // Confirm Modal
     function openConfirm(title, body, okLabel, onConfirm) {
       document.getElementById("confirm-modal-title").textContent = title;
       document.getElementById("confirm-modal-body").textContent = body;
@@ -917,7 +1574,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
       modal.classList.remove("flex");
     }
 
-    // Cloud DB (Supabase REST) Helpers
+    // Cloud DB (Supabase REST)
     function getCloudConfig() {
       let saved = null;
       try {
@@ -982,7 +1639,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
         if (caption) caption.textContent = "Showing latest 2 tests · Local Mode";
         if (banner) {
           banner.className = "rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3 text-xs text-slate-600 dark:text-slate-300 mb-4";
-          banner.textContent = "Currently in Local Mode. Connect a free Supabase project to sync tests across devices and let others take your hosted tests.";
+          banner.textContent = "Currently in Local Mode. Connect a free Supabase project to sync tests across devices.";
         }
       }
     }
@@ -1065,7 +1722,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
                 : (attemptsMap[r.id] || [])
             };
           });
-          // Keep any local-only unsynced tests and push them up
           const localOnly = library.filter((t) => !cloudIds.has(t.id));
           for (const t of localOnly) {
             merged.push(t);
@@ -1075,7 +1731,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
           saveLibrary();
           saveAttemptsMap();
         } else {
-          // Empty cloud table: push current library up
           for (const t of library) {
             await cloudUpsertTest(t);
           }
@@ -1092,57 +1747,71 @@ Why: Creating an index on email avoids slow full collection scans.`;
       }
     }
 
-    // Shared Card Renderer (Used by both Home [2 tests] and All Tests view)
+    // Shared Card Renderer
     function renderTestCards(container, testList) {
       container.innerHTML = "";
       if (testList.length === 0) {
-        container.innerHTML = `<div class="md:col-span-2 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-8 text-center text-sm text-slate-500">No tests match your search or filter.</div>`;
+        container.innerHTML = `<div class="md:col-span-2 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-10 text-center text-sm text-slate-500 dark:text-slate-400">No tests match your search or filter.</div>`;
         return;
       }
 
-      testList.forEach((test) => {
+      testList.forEach((test, idx) => {
         const categories = [...new Set(test.questions.map((q) => q.category))];
         const attempts = test.attempts || [];
         const bestPct = attempts.length > 0 ? Math.max(...attempts.map((a) => a.pct)) : null;
+        const extraCats = categories.length > 4 ? categories.length - 4 : 0;
+
+        const iconSvg = idx % 2 === 0
+          ? `<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>`
+          : `<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>`;
 
         const card = document.createElement("div");
-        card.className = "rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs flex flex-col justify-between gap-4";
+        card.className = "group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xs hover:shadow-md hover:border-indigo-300 dark:hover:border-indigo-700 transition-all duration-150 flex flex-col justify-between gap-4";
         card.innerHTML = `
           <div>
-            <div class="flex items-start justify-between gap-2 mb-2">
-              <div>
-                <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug">${escapeHtml(test.title)}</h3>
-                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${test.questions.length} MCQs · Added ${escapeHtml(test.createdAt || "Today")}</div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="flex items-start gap-3 min-w-0">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400">
+                  ${iconSvg}
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">${escapeHtml(test.title)}</h3>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                    ${test.questions.length} MCQs · Added ${escapeHtml(test.createdAt || "Today")}
+                  </div>
+                </div>
               </div>
               ${
                 bestPct !== null
-                  ? `<span class="shrink-0 rounded-full px-2.5 py-1 text-xs font-bold ${
+                  ? `<span class="shrink-0 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold ${
                       bestPct >= 80
                         ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
                         : bestPct >= 50
-                        ? "bg-amber-100 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300"
+                        ? "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
                         : "bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-300"
                     }">Best: ${bestPct}%</span>`
-                  : `<span class="shrink-0 rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-semibold text-slate-500 dark:text-slate-400">New</span>`
+                  : `<span class="shrink-0 rounded-full bg-sky-100 dark:bg-sky-950/60 px-2.5 py-1 text-xs font-semibold text-sky-700 dark:text-sky-300">New</span>`
               }
             </div>
-            <div class="flex flex-wrap gap-1.5 mt-3">
-              ${categories.slice(0, 5).map((c) => `<span class="rounded-md bg-slate-100 dark:bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:text-slate-300">${escapeHtml(c)}</span>`).join("")}
+
+            <div class="flex flex-wrap gap-1.5">
+              ${categories.slice(0, 4).map((c) => `<span class="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-[11px] font-medium text-slate-600 dark:text-slate-300">${escapeHtml(c)}</span>`).join("")}
+              ${extraCats > 0 ? `<span class="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 text-[11px] font-semibold text-slate-500">+${extraCats}</span>` : ""}
             </div>
           </div>
 
           <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
             <div class="flex items-center gap-2">
-              <button data-action="launch" data-id="${escapeHtml(test.id)}" type="button" class="rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-indigo-700 transition">
-                Open Test
+              <button data-action="launch" data-id="${escapeHtml(test.id)}" type="button" class="rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 px-4 py-2 text-xs font-bold text-white hover:opacity-95 shadow-2xs transition">
+                ▶ Open Test →
               </button>
-              <button data-action="history" data-id="${escapeHtml(test.id)}" type="button" class="rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition">
+              <button data-action="history" data-id="${escapeHtml(test.id)}" type="button" class="rounded-full border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition">
                 History (${attempts.length})
               </button>
             </div>
             ${
               !test.builtIn
-                ? `<button data-action="delete" data-id="${escapeHtml(test.id)}" type="button" class="rounded-lg px-2 py-1.5 text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40">Delete</button>`
+                ? `<button data-action="delete" data-id="${escapeHtml(test.id)}" type="button" class="rounded-full bg-rose-50 dark:bg-rose-950/40 px-3 py-1.5 text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-100 dark:hover:bg-rose-900/50 transition">Delete</button>`
                 : ""
             }
           </div>
@@ -1157,9 +1826,15 @@ Why: Creating an index on email avoids slow full collection scans.`;
           const test = library.find((t) => t.id === id);
           if (!test) return;
 
+          const curView = !document.getElementById("all-tests-view").classList.contains("hidden")
+            ? "all-tests-view"
+            : "home-view";
+
           if (action === "launch") {
+            lastLibraryView = curView;
             openLaunchScreen(test);
           } else if (action === "history") {
+            lastLibraryView = curView;
             openHistoryModal(test);
           } else if (action === "delete") {
             openConfirm(
@@ -1173,6 +1848,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
                 cloudDeleteTest(id);
                 renderHome();
                 if (!document.getElementById("all-tests-view").classList.contains("hidden")) {
+                  populateAllTestsCategories();
                   renderAllTests();
                 }
                 showToast("Test deleted.");
@@ -1183,7 +1859,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
       });
     }
 
-    // Home Dashboard Rendering (Shows only latest 2 tests)
     function renderHome() {
       const totalTests = library.length;
       const totalQs = library.reduce((sum, t) => sum + t.questions.length, 0);
@@ -1192,22 +1867,28 @@ Why: Creating an index on email avoids slow full collection scans.`;
       const bestScores = library
         .filter((t) => t.attempts && t.attempts.length > 0)
         .map((t) => Math.max(...t.attempts.map((a) => a.pct)));
-      const avgBest = bestScores.length > 0
-        ? Math.round(bestScores.reduce((a, b) => a + b, 0) / bestScores.length) + "%"
-        : "—";
+      const avgBestNum = bestScores.length > 0
+        ? Math.round(bestScores.reduce((a, b) => a + b, 0) / bestScores.length)
+        : 0;
 
       document.getElementById("stat-total-tests").textContent = totalTests;
       document.getElementById("stat-total-questions").textContent = totalQs;
       document.getElementById("stat-total-attempts").textContent = totalAttempts;
-      document.getElementById("stat-avg-score").textContent = avgBest;
+      document.getElementById("stat-avg-score").textContent = bestScores.length > 0 ? `${avgBestNum}%` : "—";
       document.getElementById("view-all-label").textContent = `View All Tests (${totalTests})`;
 
-      const recentTwo = library.slice(0, 2);
-      renderTestCards(document.getElementById("tests-grid"), recentTwo);
+      const completionPct = totalTests > 0 ? Math.round((bestScores.length / totalTests) * 100) : 0;
+      document.getElementById("bottom-progress-bar").style.width = `${completionPct}%`;
+      document.getElementById("bottom-progress-pct").textContent = `${completionPct}%`;
+      document.getElementById("bottom-progress-text").textContent =
+        bestScores.length > 0
+          ? `Completed ${bestScores.length} of ${totalTests} saved tests — keep improving your score!`
+          : "Track your progress and improve your score!";
+
+      renderTestCards(document.getElementById("tests-grid"), library.slice(0, 2));
       updateCloudIndicators(isCloudConfigured() ? "ok" : "local");
     }
 
-    // All Tests Section Rendering
     function populateAllTestsCategories() {
       const select = document.getElementById("all-tests-category");
       const currentVal = select.value || "all";
@@ -1215,13 +1896,49 @@ Why: Creating an index on email avoids slow full collection scans.`;
       select.innerHTML = `<option value="all">All Categories</option>` +
         allCats.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
       select.value = allCats.includes(currentVal) ? currentVal : "all";
+      renderCategoryPills(allCats, select.value);
+    }
+
+    function renderCategoryPills(allCats, activeCat) {
+      const container = document.getElementById("all-category-pills");
+      if (!container) return;
+      const pills = [{ label: "All", val: "all", count: library.length }].concat(
+        allCats.map((c) => ({
+          label: c,
+          val: c,
+          count: library.filter((t) => t.questions.some((q) => q.category === c)).length
+        }))
+      );
+      container.innerHTML = pills.map((p) => {
+        const active = p.val === activeCat;
+        const cls = active
+          ? "rounded-full bg-indigo-600 px-3 py-1 text-xs font-bold text-white shadow-2xs transition"
+          : "rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition";
+        return `<button type="button" data-cat-pill="${escapeHtml(p.val)}" class="${cls}">${escapeHtml(p.label)} (${p.count})</button>`;
+      }).join("");
+
+      container.querySelectorAll("button[data-cat-pill]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.dataset.catPill;
+          document.getElementById("all-tests-category").value = val;
+          renderCategoryPills(allCats, val);
+          renderAllTests();
+        });
+      });
     }
 
     function renderAllTests() {
       const query = (document.getElementById("all-tests-search").value || "").trim().toLowerCase();
       const cat = document.getElementById("all-tests-category").value || "all";
+      const sortBy = (document.getElementById("all-tests-sort") && document.getElementById("all-tests-sort").value) || "newest";
 
-      const filtered = library.filter((t) => {
+      const totalQs = library.reduce((sum, t) => sum + t.questions.length, 0);
+      const totalRuns = library.reduce((sum, t) => sum + (t.attempts ? t.attempts.length : 0), 0);
+      document.getElementById("all-stat-tests").textContent = library.length;
+      document.getElementById("all-stat-qs").textContent = totalQs;
+      document.getElementById("all-stat-runs").textContent = totalRuns;
+
+      let filtered = library.filter((t) => {
         const matchesCat = cat === "all" || t.questions.some((q) => q.category === cat);
         const matchesQuery = !query ||
           t.title.toLowerCase().includes(query) ||
@@ -1229,9 +1946,256 @@ Why: Creating an index on email avoids slow full collection scans.`;
         return matchesCat && matchesQuery;
       });
 
+      if (sortBy === "best") {
+        filtered = filtered.slice().sort((a, b) => {
+          const bestA = a.attempts && a.attempts.length ? Math.max(...a.attempts.map((x) => x.pct)) : -1;
+          const bestB = b.attempts && b.attempts.length ? Math.max(...b.attempts.map((x) => x.pct)) : -1;
+          return bestB - bestA;
+        });
+      } else if (sortBy === "questions") {
+        filtered = filtered.slice().sort((a, b) => b.questions.length - a.questions.length);
+      } else if (sortBy === "title") {
+        filtered = filtered.slice().sort((a, b) => a.title.localeCompare(b.title));
+      }
+
       document.getElementById("all-tests-count-sub").textContent =
         `Showing ${filtered.length} of ${library.length} saved test${library.length === 1 ? "" : "s"}.`;
       renderTestCards(document.getElementById("all-tests-grid"), filtered);
+    }
+
+    function renderMyResultsView() {
+      const container = document.getElementById("my-results-list");
+      const allRuns = [];
+      library.forEach((test) => {
+        (test.attempts || []).forEach((a, idx) => {
+          allRuns.push({ test, attempt: a, runNumber: idx + 1 });
+        });
+      });
+
+      if (allRuns.length === 0) {
+        container.innerHTML = `<div class="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-10 text-center text-sm text-slate-500">No completed runs yet. Open any test to record your first result!</div>`;
+        return;
+      }
+
+      container.innerHTML = allRuns.slice().reverse().map(({ test, attempt, runNumber }, i) => {
+        const hasFull = Boolean(attempt.answers && typeof attempt.answers === "object");
+        return `
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-2xs">
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">${escapeHtml(test.title)}</span>
+                <span class="rounded-full bg-indigo-50 dark:bg-indigo-950/60 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700 dark:text-indigo-300 uppercase">${escapeHtml(attempt.mode)}</span>
+                <span class="text-xs text-slate-400">Run #${runNumber}</span>
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">${escapeHtml(attempt.date)} · Time ${escapeHtml(attempt.time)}</div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="rounded-full px-3 py-1 text-xs font-extrabold ${
+                attempt.pct >= 80
+                  ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
+                  : attempt.pct >= 50
+                  ? "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
+                  : "bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-300"
+              }">${attempt.correct}/${attempt.total} (${attempt.pct}%)</span>
+              ${
+                hasFull
+                  ? `<button data-my-result-idx="${allRuns.length - 1 - i}" type="button" class="rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-indigo-700 transition">View Full Result →</button>`
+                  : `<span class="rounded-lg bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] text-slate-500">Summary only</span>`
+              }
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll("button[data-my-result-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = allRuns[Number(btn.dataset.myResultIdx)];
+          if (!item) return;
+          lastLibraryView = "my-results-view";
+          openSavedAttemptResult(item.test, item.attempt, item.runNumber);
+        });
+      });
+    }
+
+    const PROFILE_KEY = "arunkumar_exam_hub_profile_v1";
+    const PREFS_KEY = "arunkumar_exam_hub_prefs_v1";
+
+    function loadProfileData() {
+      const defaults = {
+        name: "Arunkumar",
+        role: "IT Student · Data Analytics & Software Interview Prep",
+        skills: ["Power BI", "SQL", "Java", "Python", "React"]
+      };
+      try {
+        const raw = localStorage.getItem(PROFILE_KEY);
+        if (raw) return { ...defaults, ...JSON.parse(raw) };
+      } catch (e) {}
+      return defaults;
+    }
+
+    function saveProfileData(p) {
+      try { localStorage.setItem(PROFILE_KEY, JSON.stringify(p)); } catch (e) {}
+    }
+
+    function applyProfileHeaderUI() {
+      const p = loadProfileData();
+      const firstLetter = (p.name || "A").trim().charAt(0).toUpperCase() || "A";
+      const shortName = (p.name || "Arun").trim().split(/\s+/)[0].slice(0, 12);
+      const topLetter = document.getElementById("topbar-avatar-letter");
+      const topName = document.getElementById("topbar-profile-name");
+      if (topLetter) topLetter.textContent = firstLetter;
+      if (topName) topName.textContent = shortName;
+    }
+
+    function loadPrefs() {
+      const defaults = { defaultTimer: true, pdfKeepTogether: true };
+      try {
+        const raw = localStorage.getItem(PREFS_KEY);
+        if (raw) return { ...defaults, ...JSON.parse(raw) };
+      } catch (e) {}
+      return defaults;
+    }
+
+    function savePrefs(prefs) {
+      try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) {}
+    }
+
+    function renderProfileView() {
+      const p = loadProfileData();
+      const firstLetter = (p.name || "A").trim().charAt(0).toUpperCase() || "A";
+      document.getElementById("profile-avatar-letter").textContent = firstLetter;
+      document.getElementById("profile-display-name").textContent = p.name;
+      document.getElementById("profile-display-role").textContent = p.role;
+      document.getElementById("profile-skills-chips").innerHTML = (p.skills || [])
+        .map((s) => `<span class="rounded-full bg-white/15 border border-white/20 px-3 py-1 text-xs font-semibold text-white">${escapeHtml(s)}</span>`)
+        .join("");
+
+      const totalTests = library.length;
+      const totalRuns = library.reduce((sum, t) => sum + (t.attempts ? t.attempts.length : 0), 0);
+      const bestScores = library
+        .filter((t) => t.attempts && t.attempts.length > 0)
+        .map((t) => Math.max(...t.attempts.map((a) => a.pct)));
+      const avgBest = bestScores.length > 0
+        ? Math.round(bestScores.reduce((a, b) => a + b, 0) / bestScores.length) + "%"
+        : "—";
+
+      const uniqueDates = new Set();
+      library.forEach((t) => (t.attempts || []).forEach((a) => uniqueDates.add(a.date)));
+      const streakDays = uniqueDates.size;
+
+      document.getElementById("profile-summary-stats").innerHTML = `
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3.5 shadow-2xs">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-indigo-100 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 font-bold">T</div>
+          <div>
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Saved Tests</div>
+            <div class="text-2xl font-extrabold text-slate-900 dark:text-white">${totalTests}</div>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3.5 shadow-2xs">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 font-bold">R</div>
+          <div>
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Completed Runs</div>
+            <div class="text-2xl font-extrabold text-slate-900 dark:text-white">${totalRuns}</div>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3.5 shadow-2xs">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 font-bold">%</div>
+          <div>
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Average Best Score</div>
+            <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">${avgBest}</div>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-center gap-3.5 shadow-2xs">
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 font-bold">D</div>
+          <div>
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Active Study Days</div>
+            <div class="text-2xl font-extrabold text-slate-900 dark:text-white">${streakDays} day${streakDays === 1 ? "" : "s"}</div>
+          </div>
+        </div>
+      `;
+
+      const catAcc = {};
+      library.forEach((t) => {
+        (t.attempts || []).forEach((a) => {
+          if (!a.answers) return;
+          t.questions.forEach((q) => {
+            if (!catAcc[q.category]) catAcc[q.category] = { correct: 0, total: 0 };
+            catAcc[q.category].total++;
+            if (a.answers[q.id] === q.answer) catAcc[q.category].correct++;
+          });
+        });
+      });
+
+      const masteryContainer = document.getElementById("profile-mastery-bars");
+      const catEntries = Object.entries(catAcc);
+      if (catEntries.length === 0) {
+        masteryContainer.innerHTML = `<div class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-5 text-center text-xs sm:text-sm text-slate-500">Complete any test to see your live topic mastery percentages here.</div>`;
+      } else {
+        const colors = ["bg-indigo-500", "bg-sky-500", "bg-emerald-500", "bg-amber-500", "bg-violet-500"];
+        masteryContainer.innerHTML = catEntries.map(([cat, stat], i) => {
+          const pct = Math.round((stat.correct / stat.total) * 100);
+          return `
+            <div>
+              <div class="flex items-center justify-between text-xs sm:text-sm mb-1.5">
+                <span class="font-semibold text-slate-800 dark:text-slate-200">${escapeHtml(cat)}</span>
+                <span class="font-bold text-slate-700 dark:text-slate-300 tabular-nums">${pct}%</span>
+              </div>
+              <div class="h-2.5 w-full rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                <div class="h-full rounded-full ${colors[i % colors.length]}" style="width: ${pct}%"></div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      const maxScore = bestScores.length > 0 ? Math.max(...bestScores) : 0;
+      const badges = [
+        { title: "First Test", unlocked: totalRuns >= 1, color: "bg-indigo-100 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300" },
+        { title: "80%+ Scorer", unlocked: maxScore >= 80, color: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300" },
+        { title: "5+ Runs", unlocked: totalRuns >= 5, color: "bg-sky-100 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300" },
+        { title: "Cloud Ready", unlocked: isCloudConfigured(), color: "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300" }
+      ];
+      document.getElementById("profile-badges-grid").innerHTML = badges.map((b) => `
+        <div class="rounded-xl border ${b.unlocked ? "border-indigo-200 dark:border-indigo-800" : "border-slate-200 dark:border-slate-800 opacity-45"} p-3 text-center">
+          <div class="mx-auto mb-1.5 flex h-9 w-9 items-center justify-center rounded-full ${b.color} text-xs font-extrabold">${b.unlocked ? "★" : "○"}</div>
+          <div class="text-xs font-bold text-slate-800 dark:text-slate-200">${escapeHtml(b.title)}</div>
+        </div>
+      `).join("");
+
+      const allRuns = [];
+      library.forEach((t) => (t.attempts || []).forEach((a, idx) => allRuns.push({ test: t, attempt: a, runNumber: idx + 1 })));
+      const actEl = document.getElementById("profile-recent-activity");
+      if (allRuns.length === 0) {
+        actEl.innerHTML = `<div class="text-xs sm:text-sm text-slate-500">No recent activity yet.</div>`;
+      } else {
+        actEl.innerHTML = allRuns.slice(-4).reverse().map(({ test, attempt }) => `
+          <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800 px-3.5 py-2.5 text-xs sm:text-sm">
+            <div class="min-w-0">
+              <div class="font-semibold text-slate-800 dark:text-slate-200 truncate">${escapeHtml(test.title)}</div>
+              <div class="text-[11px] text-slate-500">${escapeHtml(attempt.date)} · ${escapeHtml(attempt.mode)}</div>
+            </div>
+            <span class="shrink-0 font-bold text-indigo-600 dark:text-indigo-400">${attempt.pct}%</span>
+          </div>
+        `).join("");
+      }
+    }
+
+    function renderSettingsView() {
+      const dark = document.documentElement.classList.contains("dark");
+      const prefs = loadPrefs();
+      document.getElementById("pref-dark-mode").checked = dark;
+      document.getElementById("pref-default-timer").checked = prefs.defaultTimer;
+      document.getElementById("pref-pdf-keep").checked = prefs.pdfKeepTogether;
+      const pill = document.getElementById("settings-cloud-pill");
+      if (pill) {
+        if (isCloudConfigured()) {
+          pill.className = "rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 px-2.5 py-0.5 text-xs font-bold";
+          pill.textContent = "Connected";
+        } else {
+          pill.className = "rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300 px-2.5 py-0.5 text-xs font-bold";
+          pill.textContent = "Local Mode";
+        }
+      }
     }
 
     function openHistoryModal(test) {
@@ -1242,18 +2206,43 @@ Why: Creating an index on email avoids slow full collection scans.`;
         list.innerHTML = `<div class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-5 text-center text-sm text-slate-500">No completed runs yet. Take the test to record your first score!</div>`;
       } else {
         list.innerHTML = attempts
-          .slice()
+          .map((a, origIdx) => ({ a, origIdx }))
           .reverse()
-          .map((a, idx) => `
-            <div class="flex items-center justify-between rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3 text-sm">
+          .map(({ a, origIdx }) => {
+            const hasFull = Boolean(a.answers && typeof a.answers === "object");
+            return `
+            <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3 text-sm">
               <div>
-                <div class="font-bold text-slate-900 dark:text-white">${a.correct}/${a.total} (${a.pct}%) <span class="ml-1.5 rounded-full bg-indigo-100 dark:bg-indigo-900/50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 dark:text-indigo-300 uppercase">${escapeHtml(a.mode)}</span></div>
+                <div class="font-bold text-slate-900 dark:text-white">
+                  ${a.correct}/${a.total} (${a.pct}%)
+                  <span class="ml-1.5 rounded-full bg-indigo-100 dark:bg-indigo-900/50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 dark:text-indigo-300 uppercase">${escapeHtml(a.mode)}</span>
+                  <span class="ml-1 text-xs font-semibold text-slate-400">#${origIdx + 1}</span>
+                </div>
                 <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${escapeHtml(a.date)} · Time ${escapeHtml(a.time)}</div>
               </div>
-              <span class="text-xs font-semibold text-slate-400">#${attempts.length - idx}</span>
+              <div>
+                ${
+                  hasFull
+                    ? `<button data-view-attempt="${origIdx}" type="button" class="rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-indigo-700 transition">View Full Result →</button>`
+                    : `<span class="inline-block rounded-lg bg-slate-200/80 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-medium text-slate-500 dark:text-slate-400">Summary only</span>`
+                }
+              </div>
             </div>
-          `)
+          `;
+          })
           .join("");
+
+        list.querySelectorAll("button[data-view-attempt]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.viewAttempt);
+            const attempt = attempts[idx];
+            if (!attempt) return;
+            const m = document.getElementById("history-modal");
+            m.classList.add("hidden");
+            m.classList.remove("flex");
+            openSavedAttemptResult(test, attempt, idx + 1);
+          });
+        });
       }
       const modal = document.getElementById("history-modal");
       modal.classList.remove("hidden");
@@ -1265,14 +2254,11 @@ Why: Creating an index on email avoids slow full collection scans.`;
       const text = rawText.trim();
       if (!text) return { error: "Paste Markdown or JSON above to preview." };
 
-      // JSON support
       if (text.startsWith("{") || text.startsWith("[")) {
         try {
           const obj = JSON.parse(text);
           const qs = Array.isArray(obj) ? obj : obj.questions;
-          if (!Array.isArray(qs) || qs.length === 0) {
-            return { error: "JSON detected, but no questions array found." };
-          }
+          if (!Array.isArray(qs) || qs.length === 0) return { error: "JSON detected, but no questions array found." };
           const normalized = qs.map((q, i) => ({
             id: i + 1,
             category: q.category || "General",
@@ -1292,7 +2278,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
         }
       }
 
-      // Markdown parser
       const lines = text.split(/\r?\n/);
       let title = "Untitled Tech Test";
       let currentTopic = "General";
@@ -1343,14 +2328,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
         const qMatch = line.match(/^(?:Q\d*|Question\s*\d*)\s*[:.)\-]\s*(.+)$/i);
         if (qMatch) {
           pushCurrent();
-          cur = {
-            category: currentCategory,
-            topic: currentTopic,
-            question: qMatch[1],
-            options: [],
-            answer: null,
-            explanation: ""
-          };
+          cur = { category: currentCategory, topic: currentTopic, question: qMatch[1], options: [], answer: null, explanation: "" };
           continue;
         }
 
@@ -1373,13 +2351,9 @@ Why: Creating an index on email avoids slow full collection scans.`;
           continue;
         }
 
-        // Continuation line
         if (cur) {
-          if (cur.explanation) {
-            cur.explanation += " " + line;
-          } else if (cur.options.length === 0) {
-            cur.question += " " + line;
-          }
+          if (cur.explanation) cur.explanation += " " + line;
+          else if (cur.options.length === 0) cur.question += " " + line;
         }
       }
       pushCurrent();
@@ -1388,7 +2362,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
         return { error: "No complete questions detected yet. Make sure each question has Q:, options A)–D), and Answer: A/B/C/D." };
       }
 
-      // Clamp answer index safety
       questions.forEach((q) => {
         if (q.answer >= q.options.length) q.answer = 0;
       });
@@ -1416,9 +2389,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
       saveOnlyBtn.disabled = false;
       const cats = [...new Set(res.questions.map((q) => q.category))];
       box.innerHTML = `
-        <div class="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold text-sm mb-2">
-          <span>Ready to import!</span>
-        </div>
+        <div class="text-emerald-700 dark:text-emerald-400 font-bold text-sm mb-2">Ready to import!</div>
         <div class="text-sm font-bold text-slate-900 dark:text-white mb-1">${escapeHtml(res.title)}</div>
         <div class="text-xs text-slate-600 dark:text-slate-300 mb-2.5">${res.questions.length} valid MCQs detected across ${cats.length} categor${cats.length === 1 ? "y" : "ies"}.</div>
         <div class="flex flex-wrap gap-1.5">
@@ -1444,15 +2415,13 @@ Why: Creating an index on email avoids slow full collection scans.`;
       document.getElementById("md-input").value = "";
       parsedDraft = null;
       showToast(`Saved "${newTest.title}"!`);
-      if (launchImmediately) {
-        openLaunchScreen(newTest);
-      } else {
+      if (launchImmediately) openLaunchScreen(newTest);
+      else {
         renderHome();
         showView("home-view");
       }
     }
 
-    // Launch Screen
     function openLaunchScreen(test) {
       activeTest = test;
       selectedMode = "exam";
@@ -1488,7 +2457,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
       }
     }
 
-    // Active Exam Engine
     function beginTest() {
       if (!activeTest) return;
       currentIndex = 0;
@@ -1529,9 +2497,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
             badge.classList.remove("bg-slate-100", "text-slate-800", "dark:bg-slate-800", "dark:text-slate-100");
             badge.classList.add("bg-rose-100", "text-rose-700", "dark:bg-rose-950", "dark:text-rose-300");
           }
-          if (secondsRemaining === 0) {
-            finishTest(true);
-          }
+          if (secondsRemaining === 0) finishTest(true);
         } else {
           document.getElementById("timer-display").textContent = formatTime(secondsElapsed);
         }
@@ -1647,18 +2613,11 @@ Why: Creating an index on email avoids slow full collection scans.`;
         btn.type = "button";
         btn.textContent = idx + 1;
         let cls = "h-9 rounded-lg text-xs font-bold transition ";
-        if (isFlagged) {
-          cls += "bg-amber-400 text-slate-950 ";
-        } else if (selectedMode === "practice" && isAnswered) {
-          cls += ans === q.answer ? "bg-emerald-600 text-white " : "bg-rose-600 text-white ";
-        } else if (isAnswered) {
-          cls += "bg-indigo-600 text-white ";
-        } else {
-          cls += "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 ";
-        }
-        if (isCurrent) {
-          cls += "ring-2 ring-slate-900 dark:ring-white ring-offset-1 dark:ring-offset-slate-900";
-        }
+        if (isFlagged) cls += "bg-amber-400 text-slate-950 ";
+        else if (selectedMode === "practice" && isAnswered) cls += ans === q.answer ? "bg-emerald-600 text-white " : "bg-rose-600 text-white ";
+        else if (isAnswered) cls += "bg-indigo-600 text-white ";
+        else cls += "border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 ";
+        if (isCurrent) cls += "ring-2 ring-slate-900 dark:ring-white ring-offset-1 dark:ring-offset-slate-900";
         btn.className = cls;
         btn.addEventListener("click", () => {
           currentIndex = idx;
@@ -1667,14 +2626,13 @@ Why: Creating an index on email avoids slow full collection scans.`;
         });
         grid.appendChild(btn);
       });
-      document.getElementById("palette-flagged-text").textContent = `${flagCount} flagged`;
+      document.getElementById("palette-summary-text").textContent = `${Object.keys(answers).length} Answered · ${flagCount} Flagged`;
     }
 
-    function finishTest(autoSubmitted = false) {
-      examFinished = true;
-      stopTimer();
-
-      const qs = activeTest.questions;
+    function renderResultsScreen(test, attemptObj, subtitleText) {
+      activeTest = test;
+      viewingAnswers = attemptObj.answers || {};
+      const qs = test.questions;
       let totalCorrect = 0;
       const catOrder = [];
       const catStats = {};
@@ -1685,41 +2643,43 @@ Why: Creating an index on email avoids slow full collection scans.`;
           catStats[q.category] = { correct: 0, total: 0 };
         }
         catStats[q.category].total++;
-        if (answers[q.id] === q.answer) {
+        if (viewingAnswers[q.id] === q.answer) {
           totalCorrect++;
           catStats[q.category].correct++;
         }
       });
 
-      const pct = Math.round((totalCorrect / qs.length) * 100);
-      const timeStr = formatTime(secondsElapsed);
+      const pct = qs.length > 0 ? Math.round((totalCorrect / qs.length) * 100) : 0;
 
-      // Save attempt history
-      if (!activeTest.attempts) activeTest.attempts = [];
-      activeTest.attempts.push({
-        date: new Date().toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }),
-        correct: totalCorrect,
-        total: qs.length,
-        pct,
-        time: timeStr,
-        mode: selectedMode
-      });
-      saveLibrary();
-      saveAttemptsMap();
-
-      document.getElementById("result-mode-badge").textContent = selectedMode === "exam" ? "Exam Completed" : "Practice Completed";
-      document.getElementById("result-test-title").textContent = activeTest.title;
+      document.getElementById("result-mode-badge").textContent =
+        attemptObj.mode === "practice" ? "Practice Mode" : "Exam Mode";
+      document.getElementById("result-test-title").textContent = test.title;
       document.getElementById("result-score-pct").textContent = `${pct}%`;
       document.getElementById("result-score-frac").textContent = `${totalCorrect} / ${qs.length} Correct`;
-      document.getElementById("result-subtitle").textContent =
-        (autoSubmitted ? "Time expired (auto-submitted). " : "") + `Time taken: ${timeStr}. Saved to your test history.`;
+      document.getElementById("result-subtitle").textContent = subtitleText;
 
-      // Category bars
+      const ring = document.getElementById("result-ring-circle");
+      if (ring) {
+        const circumference = 264;
+        ring.style.strokeDashoffset = String(circumference - (pct / 100) * circumference);
+      }
+      const correctCount = qs.filter((q) => viewingAnswers[q.id] === q.answer).length;
+      const skippedCount = qs.filter((q) => viewingAnswers[q.id] === undefined).length;
+      const wrongCount = qs.length - correctCount - skippedCount;
+      const miniPills = document.getElementById("result-mini-pills");
+      if (miniPills) {
+        miniPills.innerHTML = `
+          <span class="rounded-full bg-emerald-100 dark:bg-emerald-950/60 px-2.5 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">Correct: ${correctCount}</span>
+          <span class="rounded-full bg-rose-100 dark:bg-rose-950/60 px-2.5 py-1 text-xs font-bold text-rose-700 dark:text-rose-300">Incorrect: ${wrongCount}</span>
+          <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-600 dark:text-slate-300">Skipped: ${skippedCount}</span>
+        `;
+      }
+
       const bars = document.getElementById("result-category-bars");
       bars.innerHTML = "";
       catOrder.forEach((cat) => {
         const s = catStats[cat];
-        const cpct = Math.round((s.correct / s.total) * 100);
+        const cpct = s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0;
         const barColor = cpct >= 80 ? "bg-emerald-500" : cpct >= 50 ? "bg-amber-500" : "bg-rose-500";
         const tag = cpct >= 80 ? "Strong" : cpct >= 50 ? "Moderate" : "Focus Needed";
         const row = document.createElement("div");
@@ -1735,21 +2695,20 @@ Why: Creating an index on email avoids slow full collection scans.`;
         bars.appendChild(row);
       });
 
-      // Summary Text
       const lines = [
-        `${activeTest.title} Result — ${totalCorrect}/${qs.length} (${pct}%) | Mode: ${selectedMode} | Time: ${timeStr}`,
+        `${test.title} Result — ${totalCorrect}/${qs.length} (${pct}%) | Mode: ${attemptObj.mode} | Time: ${attemptObj.time}`,
         "",
         "Category Breakdown:"
       ];
       catOrder.forEach((cat) => {
         const s = catStats[cat];
-        const cpct = Math.round((s.correct / s.total) * 100);
+        const cpct = s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0;
         const level = cpct >= 80 ? "Strong" : cpct >= 50 ? "Moderate" : "Focus Needed";
         lines.push(`- ${cat}: ${s.correct}/${s.total} (${cpct}% - ${level})`);
       });
       const missed = qs
-        .filter((q) => answers[q.id] !== q.answer)
-        .map((q) => `Q${q.id} [${q.topic}] (${answers[q.id] === undefined ? "Skipped" : "Wrong"})`);
+        .filter((q) => viewingAnswers[q.id] !== q.answer)
+        .map((q) => `Q${q.id} [${q.topic}] (${viewingAnswers[q.id] === undefined ? "Skipped" : "Wrong"})`);
       lines.push("");
       lines.push(missed.length > 0 ? `Topics to Focus On (${missed.length}): ${missed.join(", ")}` : "Topics to Focus On: None — 100% score!");
       document.getElementById("result-summary-pre").textContent = lines.join("\n");
@@ -1760,14 +2719,48 @@ Why: Creating an index on email avoids slow full collection scans.`;
       showView("results-view");
     }
 
+    function openSavedAttemptResult(test, attempt, runNumber) {
+      const sub = `Saved Run #${runNumber} · ${attempt.date} · Time taken: ${attempt.time}`;
+      renderResultsScreen(test, attempt, sub);
+    }
+
+    function finishTest(autoSubmitted = false) {
+      examFinished = true;
+      stopTimer();
+
+      const qs = activeTest.questions;
+      let totalCorrect = 0;
+      qs.forEach((q) => {
+        if (answers[q.id] === q.answer) totalCorrect++;
+      });
+
+      const pct = qs.length > 0 ? Math.round((totalCorrect / qs.length) * 100) : 0;
+      const timeStr = formatTime(secondsElapsed);
+      const attemptObj = {
+        date: new Date().toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }),
+        correct: totalCorrect,
+        total: qs.length,
+        pct,
+        time: timeStr,
+        mode: selectedMode,
+        answers: { ...answers }
+      };
+
+      if (!activeTest.attempts) activeTest.attempts = [];
+      activeTest.attempts.push(attemptObj);
+      saveLibrary();
+      saveAttemptsMap();
+
+      const sub = (autoSubmitted ? "Time expired (auto-submitted). " : "") + `Time taken: ${timeStr}. Full answers saved to history.`;
+      renderResultsScreen(activeTest, attemptObj, sub);
+    }
+
     function updateReviewFilters() {
       document.querySelectorAll(".review-filter-btn").forEach((btn) => {
         const active = btn.dataset.filter === reviewFilter;
-        if (active) {
-          btn.className = "review-filter-btn rounded-lg bg-slate-900 dark:bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white";
-        } else {
-          btn.className = "review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300";
-        }
+        btn.className = active
+          ? "review-filter-btn rounded-lg bg-slate-900 dark:bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white"
+          : "review-filter-btn rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300";
       });
     }
 
@@ -1776,7 +2769,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
       container.innerHTML = "";
       const letters = ["A", "B", "C", "D"];
       const filtered = activeTest.questions.filter((q) => {
-        const ans = answers[q.id];
+        const ans = viewingAnswers[q.id];
         if (reviewFilter === "correct") return ans === q.answer;
         if (reviewFilter === "incorrect") return ans !== undefined && ans !== q.answer;
         if (reviewFilter === "skipped") return ans === undefined;
@@ -1789,7 +2782,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
       }
 
       filtered.forEach((q) => {
-        const userAns = answers[q.id];
+        const userAns = viewingAnswers[q.id];
         const isCorrect = userAns === q.answer;
         const isSkipped = userAns === undefined;
         const badge = isCorrect
@@ -1799,7 +2792,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
           : `<span class="rounded-full bg-rose-100 dark:bg-rose-950/60 px-2.5 py-0.5 text-xs font-bold text-rose-700 dark:text-rose-300">Incorrect</span>`;
 
         const card = document.createElement("div");
-        card.className = "rounded-xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5";
+        card.className = "review-card-item rounded-xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5";
         card.innerHTML = `
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
             <div class="flex items-center gap-2 text-xs">
@@ -1809,16 +2802,16 @@ Why: Creating an index on email avoids slow full collection scans.`;
             </div>
             ${badge}
           </div>
-          <p class="text-sm font-semibold text-slate-900 dark:text-white mb-3">${escapeHtml(q.question)}</p>
-          <div class="space-y-1.5 text-xs sm:text-sm mb-3">
+          <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mb-3.5 leading-relaxed">${escapeHtml(q.question)}</p>
+          <div class="space-y-3 text-xs sm:text-sm">
             ${
               !isSkipped && !isCorrect
-                ? `<div class="rounded-lg bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 px-3 py-2 text-rose-800 dark:text-rose-200"><span class="font-bold">Your answer:</span> ${letters[userAns]}) ${escapeHtml(q.options[userAns])}</div>`
+                ? `<div class="rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 px-4 py-3 text-rose-800 dark:text-rose-200 leading-relaxed"><span class="font-bold">Your answer:</span> ${letters[userAns]}) ${escapeHtml(q.options[userAns])}</div>`
                 : ""
             }
-            <div class="rounded-lg bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 px-3 py-2 text-emerald-900 dark:text-emerald-200"><span class="font-bold">Correct answer:</span> ${letters[q.answer]}) ${escapeHtml(q.options[q.answer])}</div>
+            <div class="rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 px-4 py-3 text-emerald-900 dark:text-emerald-200 leading-relaxed"><span class="font-bold">Correct answer:</span> ${letters[q.answer]}) ${escapeHtml(q.options[q.answer])}</div>
+            <div class="rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/50 px-4 py-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"><span class="font-bold text-indigo-900 dark:text-indigo-300">Why:</span> ${escapeHtml(q.explanation)}</div>
           </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><span class="font-semibold text-slate-800 dark:text-slate-200">Why:</span> ${escapeHtml(q.explanation)}</p>
         `;
         container.appendChild(card);
       });
@@ -1849,7 +2842,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
       document.body.removeChild(ta);
     }
 
-    // Export / Restore JSON Backup
     function exportBackup() {
       const blob = new Blob([JSON.stringify(library, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
@@ -1867,29 +2859,167 @@ Why: Creating an index on email avoids slow full collection scans.`;
       document.getElementById("restore-file-input").click();
     }
 
-    // Wire Up Events
+    function navigateToSection(viewId) {
+      stopTimer();
+      if (viewId === "home-view") renderHome();
+      else if (viewId === "all-tests-view") {
+        populateAllTestsCategories();
+        renderAllTests();
+      } else if (viewId === "my-results-view") renderMyResultsView();
+      else if (viewId === "profile-view") renderProfileView();
+      else if (viewId === "settings-view") renderSettingsView();
+      showView(viewId);
+    }
+
+    function goBackToLibrary() {
+      navigateToSection(lastLibraryView || "home-view");
+    }
+
+    // Event Listeners
+    document.querySelectorAll(".sidebar-nav-btn").forEach((btn) => {
+      btn.addEventListener("click", () => navigateToSection(btn.dataset.nav));
+    });
+
+    document.getElementById("sidebar-brand-btn").addEventListener("click", () => navigateToSection("home-view"));
+    document.getElementById("topbar-profile-btn").addEventListener("click", () => navigateToSection("profile-view"));
+
+    document.getElementById("open-mobile-sidebar-btn").addEventListener("click", () => {
+      document.getElementById("left-sidebar").classList.remove("-translate-x-full");
+      document.getElementById("mobile-sidebar-backdrop").classList.remove("hidden");
+    });
+    document.getElementById("close-mobile-sidebar-btn").addEventListener("click", closeMobileSidebar);
+    document.getElementById("mobile-sidebar-backdrop").addEventListener("click", closeMobileSidebar);
+
+    document.getElementById("global-search-input").addEventListener("input", (e) => {
+      const q = e.target.value;
+      document.getElementById("all-tests-search").value = q;
+      if (q.trim().length > 0) {
+        populateAllTestsCategories();
+        renderAllTests();
+        showView("all-tests-view");
+      } else if (!document.getElementById("all-tests-view").classList.contains("hidden")) {
+        renderAllTests();
+      }
+    });
+
     document.getElementById("theme-toggle-btn").addEventListener("click", () => {
       applyTheme(!document.documentElement.classList.contains("dark"));
     });
 
-    document.getElementById("nav-home-btn").addEventListener("click", () => {
-      stopTimer();
-      renderHome();
-      showView("home-view");
-    });
-
-    document.getElementById("open-add-test-btn").addEventListener("click", () => {
-      updateParsePreview();
-      showView("add-test-view");
-    });
     document.getElementById("hero-add-test-btn").addEventListener("click", () => {
       updateParsePreview();
       showView("add-test-view");
     });
-    document.getElementById("back-from-add-btn").addEventListener("click", () => {
-      renderHome();
-      showView("home-view");
+    document.getElementById("all-view-add-btn").addEventListener("click", () => {
+      updateParsePreview();
+      showView("add-test-view");
     });
+    document.getElementById("back-from-add-btn").addEventListener("click", goBackToLibrary);
+    // Export Answer Review as PDF
+    document.getElementById("export-review-pdf-btn").addEventListener("click", () => {
+      document.body.classList.remove("printing-md-pdf");
+      const prevTitle = document.title;
+      document.title = (activeTest ? activeTest.title : "Exam Hub") + " — Answer Review";
+      window.print();
+      setTimeout(() => { document.title = prevTitle; }, 500);
+    });
+
+    // Markdown to PDF Generator (Local Only)
+    const SAMPLE_NOTES_MD = `# Day 1–2 Quick Revision Notes
+
+## 1. Power BI (DAX)
+- **Measure vs. Calculated Column:** Measures compute dynamically in **filter context** (zero row storage); Calculated Columns compute row-by-row at refresh.
+- **CALCULATE() + REMOVEFILTERS():** Overrides or clears a slicer filter on a specific KPI card.
+
+\`\`\`dax
+All Time Sales = CALCULATE(SUM(Orders[Sales]), REMOVEFILTERS(DateTable[Year]))
+\`\`\`
+
+## 2. SQL & DBMS
+- **LEFT JOIN:** Returns all rows from the left table and \`NULL\` where no match exists on the right.
+- **WHERE vs. HAVING:** \`WHERE\` filters rows before grouping; \`HAVING\` filters aggregated groups after \`GROUP BY\`.
+
+## 3. React & MongoDB
+- **useEffect([]):** Runs once when the component mounts (ideal for initial API calls).
+- **MongoDB Index:** Adding an index on \`email\` avoids slow full collection scans on login.`;
+
+    function renderMarkdownSimple(md) {
+      if (window.marked && typeof window.marked.parse === "function") {
+        return window.marked.parse(md);
+      }
+      return "<pre style='white-space:pre-wrap;font-family:inherit'>" + escapeHtml(md) + "</pre>";
+    }
+
+    function groupSectionsForPrint(rawHtml) {
+      const temp = document.createElement("div");
+      temp.innerHTML = rawHtml;
+      const out = document.createElement("div");
+      let currentSection = null;
+
+      Array.from(temp.childNodes).forEach((node) => {
+        if (node.nodeType === 1 && (node.tagName === "H2" || node.tagName === "H3")) {
+          currentSection = document.createElement("section");
+          currentSection.className = "pdf-section";
+          currentSection.appendChild(node.cloneNode(true));
+          out.appendChild(currentSection);
+        } else if (currentSection) {
+          currentSection.appendChild(node.cloneNode(true));
+        } else {
+          out.appendChild(node.cloneNode(true));
+        }
+      });
+      return out.innerHTML;
+    }
+
+    function openPdfFullscreenPreview() {
+      const md = document.getElementById("pdf-md-input").value.trim();
+      if (!md) {
+        showToast("Paste some Markdown text first!");
+        return;
+      }
+      const docTitle = document.getElementById("pdf-doc-title").value.trim() || "Study Notes";
+      document.getElementById("pdf-preview-title-badge").textContent = docTitle;
+      const paper = document.getElementById("pdf-paper");
+      const rendered = groupSectionsForPrint(renderMarkdownSimple(md));
+      paper.innerHTML = `<div style="font-size:11px;color:#64748b;margin-bottom:14px;display:flex;justify-content:space-between;border-bottom:1px solid #e2e8f0;padding-bottom:8px;"><span><strong>${escapeHtml(docTitle)}</strong></span><span>Generated ${new Date().toLocaleDateString()}</span></div>` + rendered;
+
+      const modal = document.getElementById("pdf-fullscreen-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    document.getElementById("pdf-preview-btn").addEventListener("click", openPdfFullscreenPreview);
+    document.getElementById("pdf-preview-btn-2").addEventListener("click", openPdfFullscreenPreview);
+
+    document.getElementById("pdf-back-edit-btn").addEventListener("click", () => {
+      const modal = document.getElementById("pdf-fullscreen-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+
+    document.getElementById("pdf-download-btn").addEventListener("click", () => {
+      const docTitle = document.getElementById("pdf-doc-title").value.trim() || "Study Notes";
+      const keepTogether = document.getElementById("pdf-keep-together-toggle").checked;
+      const prevTitle = document.title;
+      document.title = docTitle;
+      document.body.classList.add("printing-md-pdf");
+      document.body.classList.toggle("pdf-keep-sections", keepTogether);
+      window.print();
+      setTimeout(() => {
+        document.body.classList.remove("printing-md-pdf", "pdf-keep-sections");
+        document.title = prevTitle;
+      }, 500);
+    });
+
+    document.getElementById("pdf-load-sample-btn").addEventListener("click", () => {
+      document.getElementById("pdf-md-input").value = SAMPLE_NOTES_MD;
+    });
+
+    document.getElementById("pdf-clear-btn").addEventListener("click", () => {
+      document.getElementById("pdf-md-input").value = "";
+    });
+
+    document.getElementById("view-all-tests-btn").addEventListener("click", () => navigateToSection("all-tests-view"));
 
     document.getElementById("md-input").addEventListener("input", updateParsePreview);
     document.getElementById("load-sample-btn").addEventListener("click", () => {
@@ -1904,9 +3034,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
     document.getElementById("save-only-btn").addEventListener("click", () => saveParsedTest(false));
 
     document.getElementById("export-backup-btn").addEventListener("click", exportBackup);
-    document.getElementById("mobile-export-btn").addEventListener("click", exportBackup);
     document.getElementById("import-backup-btn").addEventListener("click", triggerRestore);
-    document.getElementById("mobile-import-btn").addEventListener("click", triggerRestore);
 
     document.getElementById("restore-file-input").addEventListener("change", (e) => {
       const file = e.target.files[0];
@@ -1928,10 +3056,76 @@ Why: Creating an index on email avoids slow full collection scans.`;
       reader.readAsText(file);
     });
 
-    document.getElementById("launch-back-btn").addEventListener("click", () => {
-      renderHome();
-      showView("home-view");
+    document.getElementById("launch-back-btn").addEventListener("click", goBackToLibrary);
+    document.getElementById("result-top-back-btn").addEventListener("click", goBackToLibrary);
+    document.getElementById("export-review-pdf-top-btn").addEventListener("click", () => {
+      document.getElementById("export-review-pdf-btn").click();
     });
+
+    document.getElementById("open-edit-profile-btn").addEventListener("click", () => {
+      const p = loadProfileData();
+      document.getElementById("ep-name-input").value = p.name;
+      document.getElementById("ep-role-input").value = p.role;
+      document.getElementById("ep-skills-input").value = (p.skills || []).join(", ");
+      const m = document.getElementById("edit-profile-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    });
+
+    function closeEditProfile() {
+      const m = document.getElementById("edit-profile-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    document.getElementById("close-edit-profile-btn").addEventListener("click", closeEditProfile);
+    document.getElementById("cancel-edit-profile-btn").addEventListener("click", closeEditProfile);
+    document.getElementById("save-edit-profile-btn").addEventListener("click", () => {
+      const name = document.getElementById("ep-name-input").value.trim() || "Arunkumar";
+      const role = document.getElementById("ep-role-input").value.trim() || "IT Student";
+      const skills = document.getElementById("ep-skills-input").value
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean);
+      saveProfileData({ name, role, skills });
+      applyProfileHeaderUI();
+      renderProfileView();
+      closeEditProfile();
+      showToast("Profile updated!");
+    });
+
+    document.getElementById("pref-dark-mode").addEventListener("change", (e) => {
+      applyTheme(e.target.checked);
+    });
+    document.getElementById("pref-default-timer").addEventListener("change", (e) => {
+      const prefs = loadPrefs();
+      prefs.defaultTimer = e.target.checked;
+      savePrefs(prefs);
+      document.getElementById("launch-timer-toggle").checked = prefs.defaultTimer;
+      showToast("Default timer preference saved.");
+    });
+    document.getElementById("pref-pdf-keep").addEventListener("change", (e) => {
+      const prefs = loadPrefs();
+      prefs.pdfKeepTogether = e.target.checked;
+      savePrefs(prefs);
+      document.getElementById("pdf-keep-together-toggle").checked = prefs.pdfKeepTogether;
+      showToast("PDF pagination preference saved.");
+    });
+    document.getElementById("clear-attempts-btn").addEventListener("click", () => {
+      openConfirm(
+        "Clear Attempt History?",
+        "This will remove your local attempt scores and history from this browser. Your tests in Supabase stay untouched.",
+        "Clear History",
+        () => {
+          library.forEach((t) => { t.attempts = []; });
+          saveLibrary();
+          saveAttemptsMap();
+          renderHome();
+          showToast("Local attempt history cleared.");
+        }
+      );
+    });
+
     document.getElementById("mode-exam-btn").addEventListener("click", () => {
       selectedMode = "exam";
       updateModeButtons();
@@ -2005,8 +3199,7 @@ Why: Creating an index on email avoids slow full collection scans.`;
         "Exit to Library",
         () => {
           stopTimer();
-          renderHome();
-          showView("home-view");
+          goBackToLibrary();
         }
       );
     });
@@ -2027,10 +3220,6 @@ Why: Creating an index on email avoids slow full collection scans.`;
     document.getElementById("copy-result-btn").addEventListener("click", copyResultSummary);
     document.getElementById("copy-result-btn-2").addEventListener("click", copyResultSummary);
     document.getElementById("retake-test-btn").addEventListener("click", () => openLaunchScreen(activeTest));
-    document.getElementById("result-home-btn").addEventListener("click", () => {
-      renderHome();
-      showView("home-view");
-    });
 
     document.querySelectorAll(".review-filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2040,48 +3229,15 @@ Why: Creating an index on email avoids slow full collection scans.`;
       });
     });
 
-    // Keyboard shortcuts during active test
-    document.addEventListener("keydown", (e) => {
-      if (document.getElementById("exam-view").classList.contains("hidden") || examFinished) return;
-      if (!document.getElementById("confirm-modal").classList.contains("hidden")) return;
-      const key = e.key.toLowerCase();
-      const map = { a: 0, b: 1, c: 2, d: 3 };
-      if (key in map) {
-        const q = activeTest.questions[currentIndex];
-        if (selectedMode === "practice" && answers[q.id] !== undefined) return;
-        if (map[key] < q.options.length) {
-          answers[q.id] = map[key];
-          renderQuestion();
-          renderPalette();
-          updateExamProgress();
-        }
-      } else if (e.key === "ArrowRight" && currentIndex < activeTest.questions.length - 1) {
-        currentIndex++;
-        renderQuestion();
-        renderPalette();
-      } else if (e.key === "ArrowLeft" && currentIndex > 0) {
-        currentIndex--;
-        renderQuestion();
-        renderPalette();
-      }
-    });
-
-    // View All Tests & Cloud Modal Event Listeners
-    document.getElementById("view-all-tests-btn").addEventListener("click", () => {
-      populateAllTestsCategories();
-      renderAllTests();
-      showView("all-tests-view");
-    });
-
-    document.getElementById("back-from-all-btn").addEventListener("click", () => {
-      renderHome();
-      showView("home-view");
-    });
-
     document.getElementById("all-tests-search").addEventListener("input", renderAllTests);
-    document.getElementById("all-tests-category").addEventListener("change", renderAllTests);
+    document.getElementById("all-tests-category").addEventListener("change", () => {
+      const allCats = [...new Set(library.flatMap((t) => t.questions.map((q) => q.category)))].sort();
+      renderCategoryPills(allCats, document.getElementById("all-tests-category").value);
+      renderAllTests();
+    });
+    document.getElementById("all-tests-sort").addEventListener("change", renderAllTests);
 
-    document.getElementById("cloud-sync-btn").addEventListener("click", () => {
+    function openCloudModal() {
       const cfg = getCloudConfig();
       document.getElementById("sb-url-input").value = cfg.url;
       document.getElementById("sb-key-input").value = cfg.anonKey;
@@ -2089,7 +3245,10 @@ Why: Creating an index on email avoids slow full collection scans.`;
       const m = document.getElementById("cloud-modal");
       m.classList.remove("hidden");
       m.classList.add("flex");
-    });
+    }
+
+    document.getElementById("cloud-sync-btn").addEventListener("click", openCloudModal);
+    document.getElementById("settings-open-cloud-btn").addEventListener("click", openCloudModal);
 
     document.getElementById("close-cloud-btn").addEventListener("click", () => {
       const m = document.getElementById("cloud-modal");
@@ -2137,8 +3296,38 @@ Why: Creating an index on email avoids slow full collection scans.`;
       }
     });
 
+    // Keyboard shortcuts during active test
+    document.addEventListener("keydown", (e) => {
+      if (document.getElementById("exam-view").classList.contains("hidden") || examFinished) return;
+      if (!document.getElementById("confirm-modal").classList.contains("hidden")) return;
+      const key = e.key.toLowerCase();
+      const map = { a: 0, b: 1, c: 2, d: 3 };
+      if (key in map) {
+        const q = activeTest.questions[currentIndex];
+        if (selectedMode === "practice" && answers[q.id] !== undefined) return;
+        if (map[key] < q.options.length) {
+          answers[q.id] = map[key];
+          renderQuestion();
+          renderPalette();
+          updateExamProgress();
+        }
+      } else if (e.key === "ArrowRight" && currentIndex < activeTest.questions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+        renderPalette();
+      } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+        renderPalette();
+      }
+    });
+
     // Initialize
     initTheme();
+    applyProfileHeaderUI();
+    const initPrefs = loadPrefs();
+    document.getElementById("launch-timer-toggle").checked = initPrefs.defaultTimer;
+    document.getElementById("pdf-keep-together-toggle").checked = initPrefs.pdfKeepTogether;
     loadLibrary();
     renderHome();
     syncFromCloud(false);
