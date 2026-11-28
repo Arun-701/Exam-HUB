@@ -57,46 +57,30 @@
 
     @page {
       size: A4;
-      margin: 14mm;
+      margin: 16mm 14mm;
     }
 
     @media print {
-      body, body * {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-      html body[class] {
+      html, body {
         background: #ffffff !important;
-        background-image: none !important;
+        color: #0f172a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      html.dark, html.dark body { background: #ffffff !important; color: #0f172a !important; }
+      #results-view, #results-view *, #pdf-paper, #pdf-paper * {
         color: #0f172a !important;
       }
-      html.dark body[class] {
+      #results-view .bg-white, #results-view .dark\:bg-slate-900,
+      #results-view .dark\:bg-slate-800\/60, .review-card-item {
         background: #ffffff !important;
-        background-image: none !important;
+        border-color: #cbd5e1 !important;
+      }
+      .md-prose p, .md-prose li, .md-prose td, .md-prose th { color: #0f172a !important; }
+      .md-prose pre, .md-prose code {
+        background: #f8fafc !important;
         color: #0f172a !important;
-      }
-      html.dark body[class][class] {
-        background-color: #ffffff !important;
-        background-image: none !important;
-      }
-      html body[class~="bg-[#f4f6fc]"],
-      html.dark body[class~="dark:bg-slate-950"] {
-        background-color: #ffffff !important;
-      }
-      body [class*="dark:text-"] { color: #0f172a !important; }
-      body [class~="text-slate-400"],
-      body [class~="text-slate-500"],
-      body [class~="text-slate-600"],
-      body [class~="text-indigo-100"],
-      body [class*="dark:text-slate-400"],
-      body [class*="dark:text-slate-500"],
-      body [class*="dark:text-slate-600"],
-      body [class*="dark:text-indigo-100"] {
-        color: #1e293b !important;
-      }
-      #results-view h1, #results-view h2, #results-view h3, #results-view h4, #results-view h5, #results-view h6,
-      #pdf-paper h1, #pdf-paper h2, #pdf-paper h3, #pdf-paper h4, #pdf-paper h5, #pdf-paper h6 {
-        color: #000000 !important;
+        border-color: #cbd5e1 !important;
       }
       #left-sidebar, #global-header, #mobile-sidebar-backdrop, #toast, .no-print { display: none !important; }
       body.printing-md-pdf #app-shell { display: none !important; }
@@ -116,21 +100,6 @@
         max-width: 100% !important;
         min-height: 0 !important;
       }
-      .md-prose p, .md-prose li, .md-prose td, .md-prose blockquote {
-        color: #0f172a !important;
-        font-size: 10.5pt !important;
-        line-height: 1.6 !important;
-      }
-      .md-prose pre {
-        background: #f8fafc !important;
-        border: 1px solid #cbd5e1 !important;
-        color: #0f172a !important;
-        font-size: 9.5pt !important;
-      }
-      .md-prose pre code {
-        background: transparent !important;
-        color: #0f172a !important;
-      }
       .md-prose h1, .md-prose h2, .md-prose h3 {
         break-after: avoid;
         page-break-after: avoid;
@@ -149,70 +118,8 @@
         margin: 0 !important;
       }
       body:not(.printing-md-pdf) .review-card-item {
-        border: 1px solid #cbd5e1 !important;
-        background: #ffffff !important;
-        color: #0f172a !important;
         break-inside: avoid;
         page-break-inside: avoid;
-      }
-      body:not(.printing-md-pdf) .scorecard-header {
-        border: 1px solid #cbd5e1 !important;
-        background: #ffffff !important;
-        background-image: none !important;
-        color: #0f172a !important;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-      body:not(.printing-md-pdf) .scorecard-header * {
-        color: #0f172a !important;
-      }
-      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-400"],
-      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-500"],
-      body:not(.printing-md-pdf) .scorecard-header [class~="text-slate-600"],
-      body:not(.printing-md-pdf) .scorecard-header [class~="text-indigo-100"],
-      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-400"],
-      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-500"],
-      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-slate-600"],
-      body:not(.printing-md-pdf) .scorecard-header [class*="dark:text-indigo-100"],
-      #pdf-paper > div:first-child {
-        color: #1e293b !important;
-      }
-      html.dark #results-view [class*="dark:bg-"],
-      html.dark #pdf-paper [class*="dark:bg-"] {
-        background-color: #ffffff !important;
-      }
-      html.dark #results-view, html.dark #results-view *,
-      html.dark #pdf-paper, html.dark #pdf-paper * {
-        color: #0f172a !important;
-      }
-      html.dark #results-view .scorecard-header,
-      html.dark #pdf-paper {
-        background-color: #ffffff !important;
-        background-image: none !important;
-      }
-      html.dark #results-view h1, html.dark #results-view h2, html.dark #results-view h3,
-      html.dark #results-view h4, html.dark #results-view h5, html.dark #results-view h6,
-      html.dark #pdf-paper h1, html.dark #pdf-paper h2, html.dark #pdf-paper h3,
-      html.dark #pdf-paper h4, html.dark #pdf-paper h5, html.dark #pdf-paper h6 {
-        color: #000000 !important;
-      }
-      html.dark #results-view [class~="text-slate-400"],
-      html.dark #results-view [class~="text-slate-500"],
-      html.dark #results-view [class~="text-slate-600"],
-      html.dark #results-view [class~="text-indigo-100"],
-      html.dark #pdf-paper [class~="text-slate-400"],
-      html.dark #pdf-paper [class~="text-slate-500"],
-      html.dark #pdf-paper [class~="text-slate-600"],
-      html.dark #pdf-paper [class~="text-indigo-100"],
-      html.dark #results-view [class*="dark:text-slate-400"],
-      html.dark #results-view [class*="dark:text-slate-500"],
-      html.dark #results-view [class*="dark:text-slate-600"],
-      html.dark #results-view [class*="dark:text-indigo-100"],
-      html.dark #pdf-paper [class*="dark:text-slate-400"],
-      html.dark #pdf-paper [class*="dark:text-slate-500"],
-      html.dark #pdf-paper [class*="dark:text-slate-600"],
-      html.dark #pdf-paper [class*="dark:text-indigo-100"] {
-        color: #1e293b !important;
       }
     }
   </style>
@@ -757,7 +664,7 @@ create policy "Public access exam_hub_tests"
 
       <!-- VIEW 1E: SETTINGS VIEW (Full-Width) -->
       <main id="settings-view" class="hidden w-full px-4 sm:px-6 py-6 fade-in space-y-6">
-        <div class="scorecard-header rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md">
+        <div class="rounded-3xl bg-gradient-to-r from-[#4f46e5] via-[#5b47e6] to-[#6d3ae8] p-6 sm:p-8 text-white shadow-md">
           <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Settings &amp; Sync</h1>
           <p class="text-xs sm:text-sm text-indigo-100 mt-1">Manage your cloud database, backups, and exam preferences</p>
         </div>
@@ -1164,218 +1071,8 @@ create policy "Public access exam_hub_tests"
     const THEME_KEY = "arunkumar_exam_hub_theme";
 
     const DEFAULT_SUPABASE_CONFIG = {
-      url: "https://foccjlxrspwsbuzmsoxs.supabase.co",
-      anonKey: "sb_publishable_l03HnyWDd2eKaCPnnNTbSA_4OoD_tVU"
-    };
-
-    const DEFAULT_BASELINE_TEST = {
-      id: "baseline-tech-2026",
-      title: "Baseline Tech MCQ Exam",
-      createdAt: "2026-11-19",
-      builtIn: true,
-      attempts: [],
-      questions: [
-        {
-          id: 1, category: "Data Analytics & BI", topic: "Power BI (DAX)",
-          question: "In Power BI DAX, how is a Measure different from a Calculated Column?",
-          options: [
-            "A Measure is stored row by row; a Calculated Column is computed on the fly",
-            "A Measure is evaluated dynamically based on filter context; a Calculated Column is evaluated row by row and stored in the model",
-            "A Measure can only perform SUM operations; a Calculated Column supports all DAX functions",
-            "Both consume identical RAM and recalculate only on data refresh"
-          ],
-          answer: 1,
-          explanation: "Measures calculate on the fly using filter context without extra row storage; Calculated Columns compute row by row at refresh and are stored in the table."
-        },
-        {
-          id: 2, category: "Data Analytics & BI", topic: "Power BI (DAX)",
-          question: "Which DAX function is primarily used to modify or override the filter context of an expression?",
-          options: ["SUMX", "RELATED", "CALCULATE", "VALUES"],
-          answer: 2,
-          explanation: "CALCULATE(expression, filter1, ...) evaluates an expression inside a modified filter context."
-        },
-        {
-          id: 3, category: "Data Analytics & BI", topic: "Power BI (Data Modeling)",
-          question: "In a Power BI Star Schema, what is the role of a Fact table compared to a Dimension table?",
-          options: [
-            "Fact tables store descriptive attributes like Customer Name; Dimension tables store numeric transactions",
-            "Fact tables store quantitative metrics and foreign keys (Sales, Quantity); Dimension tables store descriptive attributes used for filtering (Date, Region, Product)",
-            "Fact tables always have a one-to-one relationship with every Dimension table",
-            "Dimension tables should never be connected to Fact tables"
-          ],
-          answer: 1,
-          explanation: "The central Fact table stores numeric events/metrics; surrounding Dimension tables store descriptive attributes for slicing and filtering."
-        },
-        {
-          id: 4, category: "Data Analytics & BI", topic: "Microsoft Excel",
-          question: "Why is XLOOKUP generally preferred over VLOOKUP in Microsoft Excel?",
-          options: [
-            "XLOOKUP only works on sorted numeric columns",
-            "XLOOKUP can look up values to the left or right without a hardcoded column index number and handles missing values natively",
-            "XLOOKUP automatically builds a Pivot Table from the lookup range",
-            "VLOOKUP cannot perform exact matches"
-          ],
-          answer: 1,
-          explanation: "XLOOKUP defaults to exact match, searches left or right, doesn't break when columns shift, and has a built-in fallback value."
-        },
-        {
-          id: 5, category: "Programming", topic: "Java (Collections)",
-          question: "In Java, which collection guarantees that duplicate elements are NOT stored?",
-          options: ["ArrayList", "LinkedList", "HashSet", "Vector"],
-          answer: 2,
-          explanation: "HashSet implements the Set interface, preventing duplicate elements."
-        },
-        {
-          id: 6, category: "Programming", topic: "Java (Strings)",
-          question: "In Java, what is the difference between == and .equals() when comparing two String objects?",
-          options: [
-            "== compares memory references; .equals() compares the actual character sequence",
-            "== compares character content; .equals() compares memory addresses",
-            "Both always compare character content for Strings",
-            ".equals() is only used for primitive int values"
-          ],
-          answer: 0,
-          explanation: "== checks reference equality (same object in memory), while String.equals() compares the actual text content."
-        },
-        {
-          id: 7, category: "Programming", topic: "Java (Exceptions)",
-          question: "In Java exception handling, when does a finally block execute?",
-          options: [
-            "Only when an exception is thrown and caught",
-            "Only when no exception occurs in the try block",
-            "Always after try/catch finishes (unless the JVM exits abruptly), making it ideal for closing resources",
-            "Only for checked exceptions"
-          ],
-          answer: 2,
-          explanation: "The finally block runs whether an exception is thrown or not, guaranteeing cleanup of resources like files or DB connections."
-        },
-        {
-          id: 8, category: "Programming", topic: "Python (Pandas Basics)",
-          question: "In Python Pandas, which method removes rows containing missing (NaN) values from a DataFrame?",
-          options: ["df.fillna()", "df.dropna()", "df.isnull()", "df.replace()"],
-          answer: 1,
-          explanation: "df.dropna() removes rows/columns with NaN values; df.fillna() replaces them."
-        },
-        {
-          id: 9, category: "Core CS", topic: "OOPs",
-          question: "Method overloading (same method name, different parameter lists in the same class) is an example of:",
-          options: ["Runtime polymorphism", "Compile-time polymorphism", "Data hiding", "Multiple inheritance"],
-          answer: 1,
-          explanation: "Method overloading is resolved at compile time; method overriding is runtime polymorphism."
-        },
-        {
-          id: 10, category: "Core CS", topic: "DBMS & SQL",
-          question: "In SQL, which clause filters grouped/aggregated results AFTER GROUP BY is applied?",
-          options: ["WHERE", "ORDER BY", "HAVING", "DISTINCT"],
-          answer: 2,
-          explanation: "WHERE filters rows before grouping; HAVING filters aggregated groups after GROUP BY."
-        },
-        {
-          id: 11, category: "Core CS", topic: "DBMS & SQL",
-          question: "In DBMS, what is the primary goal of database Normalization (1NF, 2NF, 3NF)?",
-          options: [
-            "To encrypt passwords stored in the database",
-            "To reduce data redundancy and prevent insert, update, and delete anomalies",
-            "To convert a relational SQL database into a NoSQL document store",
-            "To delete old rows automatically after 30 days"
-          ],
-          answer: 1,
-          explanation: "Normalization structures tables to minimize duplicate data and eliminate insert/update/delete anomalies."
-        },
-        {
-          id: 12, category: "Core CS", topic: "Computer Networks",
-          question: "Which transport-layer protocol is connection-oriented and guarantees reliable, in-order packet delivery?",
-          options: ["UDP", "IP", "TCP", "ICMP"],
-          answer: 2,
-          explanation: "TCP uses a 3-way handshake, sequencing, and acknowledgments for reliable ordered delivery."
-        },
-        {
-          id: 13, category: "Core CS", topic: "Operating Systems (Extra)",
-          question: "In Operating Systems, what is a deadlock?",
-          options: [
-            "When the CPU reaches 100% utilization during a heavy loop",
-            "When two or more processes wait indefinitely for resources held by each other",
-            "When RAM is full and pages move to disk",
-            "When a process terminates normally"
-          ],
-          answer: 1,
-          explanation: "Deadlock occurs when processes wait indefinitely in a circular dependency for resources held by one another."
-        },
-        {
-          id: 14, category: "Core CS", topic: "CNS — Security (Extra)",
-          question: "In Cryptography & Network Security (CNS), what is the key difference between Symmetric and Asymmetric encryption?",
-          options: [
-            "Symmetric uses one shared secret key for encryption and decryption; Asymmetric uses a public/private key pair",
-            "Symmetric is only used for passwords; Asymmetric cannot encrypt text",
-            "Asymmetric uses one shared key; Symmetric uses two keys",
-            "Symmetric is always slower than Asymmetric"
-          ],
-          answer: 0,
-          explanation: "Symmetric encryption (e.g., AES) shares one secret key; Asymmetric (e.g., RSA) uses a public key to encrypt and a private key to decrypt."
-        },
-        {
-          id: 15, category: "Web & APIs", topic: "React",
-          question: "In React, what is the main difference between props and state?",
-          options: [
-            "Props are passed from parent to child and are read-only; state is managed inside the component and can change over time",
-            "Props can be mutated directly inside the child; state is immutable",
-            "State can only hold strings; props can only hold numbers",
-            "Props are stored in MongoDB; state is stored in Node.js"
-          ],
-          answer: 0,
-          explanation: "Props are read-only inputs from a parent component; state is mutable local data managed with hooks like useState."
-        },
-        {
-          id: 16, category: "Web & APIs", topic: "React",
-          question: "In React functional components, which hook runs side effects like fetching API data when a component mounts?",
-          options: ["useState", "useEffect", "useRef", "useMemo"],
-          answer: 1,
-          explanation: "useEffect handles side effects after render; an empty dependency array [] runs it once on mount."
-        },
-        {
-          id: 17, category: "Web & APIs", topic: "Node.js & REST APIs",
-          question: "When testing a Node.js REST API in Postman, what do HTTP status codes 404 and 500 indicate?",
-          options: [
-            "404 = Success, 500 = Created",
-            "404 = Unauthorized, 500 = Forbidden",
-            "404 = Resource Not Found, 500 = Internal Server Error",
-            "404 = Bad Request, 500 = Redirect"
-          ],
-          answer: 2,
-          explanation: "404 means the endpoint/resource was not found; 500 means an unexpected server-side error occurred."
-        },
-        {
-          id: 18, category: "Web & APIs", topic: "MongoDB",
-          question: "In MongoDB, JSON-like records called documents (stored as BSON) are grouped inside:",
-          options: ["Tables", "Collections", "Foreign Keys", "Views"],
-          answer: 1,
-          explanation: "MongoDB groups flexible BSON documents inside Collections."
-        },
-        {
-          id: 19, category: "Resume Interview", topic: "COVID-19 Data Analysis",
-          question: "In your COVID-19 Data Analysis project, you find duplicate country-date rows and missing values before building charts. What should you do first?",
-          options: [
-            "Build the charts immediately so visuals look complete",
-            "Deduplicate rows and clean/handle missing values in Python or SQL before aggregating metrics",
-            "Replace every missing value with 0 without checking how it skews averages",
-            "Drop the entire country from the dataset"
-          ],
-          answer: 1,
-          explanation: "Always remove duplicates and handle missing values thoughtfully before aggregating or visualizing."
-        },
-        {
-          id: 20, category: "Resume Interview", topic: "Superstore Sales Dashboard",
-          question: "In your Superstore Sales Dashboard, a manager wants a Profit Margin % KPI (Total Profit / Total Sales) that updates accurately across any Region filter. How should you build it?",
-          options: [
-            "Create a Calculated Column Profit / Sales and take its Average",
-            "Create a DAX Measure using DIVIDE(SUM(Orders[Profit]), SUM(Orders[Sales]))",
-            "Calculate percentages in Excel once and import as static text",
-            "Use COUNT(Orders[Profit]) divided by COUNT(Orders[Sales])"
-          ],
-          answer: 1,
-          explanation: "A DAX Measure with DIVIDE(SUM(Profit), SUM(Sales)) computes true weighted margins dynamically under any slicer and avoids divide-by-zero errors."
-        }
-      ]
+      url: "",
+      anonKey: ""
     };
 
     const SAMPLE_MARKDOWN = `# Sunday Test #1 (Scenario Edition)
@@ -1469,18 +1166,16 @@ Why: Creating an index on email avoids slow full collection scans.`;
     }
 
     function loadLibrary() {
+      library = [];
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed) && parsed.length > 0) {
+          if (Array.isArray(parsed)) {
             library = parsed;
-            return;
           }
         }
       } catch (e) {}
-      library = [JSON.parse(JSON.stringify(DEFAULT_BASELINE_TEST))];
-      saveLibrary();
     }
 
     function saveLibrary() {
@@ -1859,6 +1554,24 @@ Why: Creating an index on email avoids slow full collection scans.`;
       });
     }
 
+    function renderLibraryEmptyState(container) {
+      container.innerHTML = `
+        <div class="md:col-span-2 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-8 sm:p-10 text-center">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">No saved tests yet</h3>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Add a test to start building your question library, or connect a cloud database.</p>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
+            <button type="button" data-empty-action="add" class="rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 transition">+ Add Test</button>
+            <button type="button" data-empty-action="cloud" class="rounded-full border border-slate-200 dark:border-slate-700 px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition">Connect Cloud DB</button>
+          </div>
+        </div>
+      `;
+      container.querySelector('[data-empty-action="add"]').addEventListener("click", () => {
+        updateParsePreview();
+        showView("add-test-view");
+      });
+      container.querySelector('[data-empty-action="cloud"]').addEventListener("click", openCloudModal);
+    }
+
     function renderHome() {
       const totalTests = library.length;
       const totalQs = library.reduce((sum, t) => sum + t.questions.length, 0);
@@ -1885,7 +1598,12 @@ Why: Creating an index on email avoids slow full collection scans.`;
           ? `Completed ${bestScores.length} of ${totalTests} saved tests — keep improving your score!`
           : "Track your progress and improve your score!";
 
-      renderTestCards(document.getElementById("tests-grid"), library.slice(0, 2));
+      const testsGrid = document.getElementById("tests-grid");
+      if (library.length === 0) {
+        renderLibraryEmptyState(testsGrid);
+      } else {
+        renderTestCards(testsGrid, library.slice(0, 2));
+      }
       updateCloudIndicators(isCloudConfigured() ? "ok" : "local");
     }
 
@@ -1960,7 +1678,13 @@ Why: Creating an index on email avoids slow full collection scans.`;
 
       document.getElementById("all-tests-count-sub").textContent =
         `Showing ${filtered.length} of ${library.length} saved test${library.length === 1 ? "" : "s"}.`;
-      renderTestCards(document.getElementById("all-tests-grid"), filtered);
+      const testsGrid = document.getElementById("all-tests-grid");
+      if (library.length === 0) {
+        document.getElementById("all-tests-count-sub").textContent = "No saved tests yet.";
+        renderLibraryEmptyState(testsGrid);
+      } else {
+        renderTestCards(testsGrid, filtered);
+      }
     }
 
     function renderMyResultsView() {
